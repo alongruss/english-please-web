@@ -1,0 +1,23 @@
+{
+  "skills": [
+    {"id": "left_to_right"},
+    {"id": "oral_blend", "complex": true},
+    {"id": "pure_sounds", "requires": ["letter.s", "letter.a", "letter.t", "letter.i", "letter.p", "letter.n", "letter.c", "letter.k", "letter.e"]},
+    {"id": "alien"},
+    {"id": "blend_cvc", "complex": true, "requires": ["oral_blend", "left_to_right", "pure_sounds"]},
+    {"id": "spell_cvc", "complex": true, "requires": ["blend_cvc"]},
+    {"id": "short_vowels", "complex": true, "requires": ["blend_cvc", "letter.o", "letter.u"]},
+    {"id": "name_tag", "complex": true, "requires": ["short_vowels"]},
+    {"id": "heart"},
+    {"id": "blends", "complex": true, "requires": ["short_vowels"]},
+    {"id": "team", "complex": true, "requires": ["blends", "name_tag"]},
+    {"id": "arc", "requires": ["team"]},
+    {"id": "magic_e", "complex": true, "requires": ["short_vowels", "name_tag", "arc"]},
+    {"id": "tail"},
+    {"id": "plural_sounds", "complex": true, "requires": ["tail"]},
+    {"id": "a_an", "complex": true, "requires": ["letter.a", "letter.e", "letter.i", "letter.o", "letter.u"]},
+    {"id": "word_colours"},
+    {"id": "third_person_s", "complex": true, "requires": ["word_colours", "tail"]},
+    {"id": "written_endings", "complex": true, "requires": ["plural_sounds", "team"]}
+  ]
+}

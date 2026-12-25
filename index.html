@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- `flutter build web --base-href` puts the address the page is served from here. -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta name="description" content="English words for young children, in pictures and sound.">
+  <meta name="theme-color" content="#FFF8E7">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="English Please">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>English Please</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { height: 100%; margin: 0; background: #FFF8E7; overscroll-behavior: none; }
+    /* The app's icon while it loads, then the button that starts it. No words: a child may be
+       holding the phone. */
+    #start {
+      position: fixed; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px;
+      width: 100%; padding: 0; border: 0; background: #FFF8E7; transition: opacity .3s; -webkit-tap-highlight-color: transparent;
+    }
+    #start.ready { cursor: pointer; }
+    #start.gone { opacity: 0; pointer-events: none; }
+    #start > img { width: min(40vmin, 220px); border-radius: 22%; }
+    #sign { position: relative; width: 104px; height: 104px; }
+    #ring { position: absolute; inset: 20px; border-radius: 50%; border: 7px solid #EFE4CB; border-top-color: #4F8FE6; animation: turn 1s linear infinite; }
+    #play { width: 100%; height: 100%; transform: scale(0); transition: transform .35s cubic-bezier(.3, 1.6, .6, 1); }
+    .ready #ring { display: none; }
+    .ready #play { transform: none; }
+    #start:focus-visible #play { filter: drop-shadow(0 0 8px #4F8FE6); }
+    #start:focus { outline: none; }
+    @keyframes turn { to { transform: rotate(1turn); } }
+    @media (max-height: 420px) { #start { flex-direction: row; } }
+    @media (prefers-reduced-motion: reduce) { #ring { animation-duration: 4s; } #play, #start { transition: none; } }
+  </style>
+</head>
+<body>
+  <button id="start" type="button" aria-label="English Please" disabled>
+    <img src="icons/Icon-512.png" alt="">
+    <span id="sign"><span id="ring"></span><img id="play" src="assets/assets/emoji/play_button.webp" alt=""></span>
+  </button>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

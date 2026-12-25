@@ -1,0 +1,589 @@
+{
+  "contentVersion": 13,
+  "units": [
+    {
+      "id": "u0",
+      "title": "Animals",
+      "icon": "dog",
+      "levels": [
+        {"id": "u0.l1", "icon": "dog", "new": ["noun.dog", "noun.cat"],
+         "exercises": [{"t": "listen_pick", "n": 4, "options": 2}]},
+        {"id": "u0.l2", "icon": "fish", "new": ["noun.fish", "noun.bird"],
+         "exercises": [{"t": "listen_pick", "n": 5, "options": 3}]},
+        {"id": "u0.l3", "icon": "cow", "new": ["noun.cow", "noun.duck"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u0.l4", "icon": "pig", "new": ["noun.pig", "noun.horse"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u0.p1", "icon": "dog", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u0.p2", "icon": "dog", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u0.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 8}]}
+      ]
+    },
+    {
+      "id": "u1",
+      "title": "Colors",
+      "icon": "red_circle",
+      "levels": [
+        {"id": "u1.l2", "icon": "red_circle", "new": ["color.red", "color.blue", "color.yellow"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u1.l4", "icon": "green_circle", "new": ["color.green", "color.orange", "color.purple"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u1.l8", "icon": "purple_circle", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u1.p1", "icon": "red_circle", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u1.p2", "icon": "red_circle", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u1.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 8}]}
+      ]
+    },
+    {
+      "id": "u5",
+      "title": "Numbers",
+      "icon": "input_numbers",
+      "levels": [
+        {"id": "u5.l1", "icon": "game_die", "new": ["num.one", "num.two", "num.three"],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "count"}]},
+        {"id": "u5.l2", "icon": "abacus", "new": ["num.four", "num.five"],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "count"}]},
+        {"id": "u5.l3", "icon": "input_numbers", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "count"}]},
+        {"id": "u5.p1", "icon": "input_numbers", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "count"}]},
+        {"id": "u5.p2", "icon": "input_numbers", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "count"}]},
+        {"id": "u5.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 8}]}
+      ]
+    },
+    {
+      "id": "u4",
+      "title": "Food",
+      "icon": "banana",
+      "levels": [
+        {"id": "u4.l1", "icon": "banana", "new": ["noun.banana", "noun.bread", "noun.milk"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u4.l2", "icon": "strawberry", "new": ["noun.cheese", "noun.carrot", "noun.strawberry"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u4.p1", "icon": "banana", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u4.p2", "icon": "banana", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u4.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 8}]}
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Body and clothes",
+      "icon": "raised_hand",
+      "levels": [
+        {"id": "u6.l1", "icon": "raised_hand", "new": ["noun.hand", "noun.eye", "noun.ear", "noun.mouth"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u6.l2", "icon": "foot", "new": ["noun.foot", "noun.leg"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u6.l3", "icon": "t-shirt", "new": ["noun.shirt", "noun.dress", "noun.shoe"],
+         "exercises": [{"t": "listen_pick", "n": 6}]},
+        {"id": "u6.l4", "icon": "billed_cap", "new": ["noun.hat", "noun.scarf"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u6.p1", "icon": "raised_hand", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u6.p2", "icon": "raised_hand", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u6.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 8}]}
+      ]
+    },
+    {
+      "id": "l1",
+      "title": "Letters",
+      "icon": "snake",
+      "fork": ["u1.l5", "u1.l7"],
+      "levels": [
+        {"id": "u1.l3", "icon": "snake", "new": ["letter.s", "noun.snake", "noun.sun", "noun.socks"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}]},
+        {"id": "u1.l5", "icon": "red_apple", "new": ["letter.a", "noun.apple", "noun.ant"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "u1.l7", "icon": "tiger", "new": ["letter.t", "noun.tiger", "noun.tomato", "noun.tent"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}]},
+        {"id": "u2.l2", "icon": "bug", "new": ["letter.i", "noun.insect"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 4}]},
+        {"id": "u2.l4", "icon": "pen", "new": ["letter.p", "noun.pen", "noun.pizza"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}]},
+        {"id": "u2.l7", "icon": "nose", "new": ["letter.n", "noun.nose", "noun.nest"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 1}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l1.p1", "icon": "snake", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l1.p2", "icon": "snake", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l1.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 9}]}
+      ]
+    },
+    {
+      "id": "u2",
+      "title": "Big and small",
+      "icon": "elephant",
+      "levels": [
+        {"id": "u2.l5", "icon": "elephant", "new": ["adj.big", "adj.small"],
+         "exercises": [{"t": "scene_pick", "mode": "size", "n": 7}]},
+        {"id": "u2.l6", "icon": "panda", "new": ["noun.panda"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "scene_pick", "mode": "size", "n": 4}]},
+        {"id": "u2.l8", "icon": "cow", "new": [],
+         "exercises": [{"t": "scene_pick", "mode": "size", "n": 7}]},
+        {"id": "u2.p1", "icon": "elephant", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 3, "mode": "size"}, {"t": "listen_pick", "n": 4}]},
+        {"id": "u2.p2", "icon": "elephant", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 3, "mode": "size"}, {"t": "listen_pick", "n": 4}]},
+        {"id": "u2.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 9}]}
+      ]
+    },
+    {
+      "id": "u8",
+      "title": "Colorful animals",
+      "icon": "artist_palette",
+      "levels": [
+        {"id": "u8.l1", "icon": "artist_palette", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 7, "mode": "tint"}]},
+        {"id": "u8.l2", "icon": "pink_heart", "new": ["color.pink", "color.brown"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "scene_pick", "n": 4, "mode": "tint"}]},
+        {"id": "u8.l3", "icon": "black_circle", "new": ["color.black"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "scene_pick", "n": 3, "mode": "tint"}, {"t": "sentence_pick", "n": 2, "mode": "tint"}]},
+        {"id": "u8.l4", "icon": "rainbow", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 4, "mode": "tint"}, {"t": "sentence_pick", "n": 3, "mode": "tint"}]},
+        {"id": "u8.p1", "icon": "artist_palette", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 3, "mode": "tint"}, {"t": "listen_pick", "n": 2}, {"t": "sentence_pick", "n": 2, "mode": "tint"}]},
+        {"id": "u8.p2", "icon": "artist_palette", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 3, "mode": "tint"}, {"t": "listen_pick", "n": 2}, {"t": "sentence_pick", "n": 2, "mode": "tint"}]},
+        {"id": "u8.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 9}]}
+      ]
+    },
+    {
+      "id": "l2",
+      "title": "More letters",
+      "icon": "kite",
+      "fork": ["u3.l7", "u3.l9"],
+      "levels": [
+        {"id": "u3.l4", "icon": "automobile", "new": ["letter.c", "noun.car", "noun.cup", "noun.cake"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}]},
+        {"id": "u3.l7", "icon": "kite", "new": ["letter.k", "noun.kite", "noun.key", "noun.kangaroo"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}]},
+        {"id": "u3.l9", "icon": "egg", "new": ["letter.e", "noun.egg", "noun.elephant"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 1}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l2.p1", "icon": "kite", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l2.p2", "icon": "kite", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l2.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 9}]}
+      ]
+    },
+    {
+      "id": "u14",
+      "title": "Opposites",
+      "icon": "fire",
+      "fork": ["u14.l2", "u14.l3"],
+      "levels": [
+        {"id": "u14.l1", "icon": "fire", "new": ["opp.hot", "opp.cold", "opp.day", "opp.night"],
+         "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
+        {"id": "u14.l2", "icon": "rocket", "new": ["opp.fast", "opp.slow"],
+         "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
+        {"id": "u14.l3", "icon": "battery", "new": ["opp.full", "opp.empty", "opp.loud", "opp.quiet"],
+         "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
+        {"id": "u14.l4", "icon": "night_with_stars", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 2, "mode": "opposite"}]},
+        {"id": "u14.p1", "icon": "fire", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
+        {"id": "u14.p2", "icon": "fire", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
+        {"id": "u14.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 9}]}
+      ]
+    },
+    {
+      "id": "u16",
+      "title": "My day",
+      "icon": "sunrise",
+      "levels": [
+        {"id": "u16.l1", "icon": "sunrise", "new": ["day.wake_up", "day.breakfast", "day.brush_teeth"],
+         "exercises": [{"t": "listen_pick", "n": 8}]},
+        {"id": "u16.l2", "icon": "school", "new": ["day.school", "day.play", "day.sleep"],
+         "exercises": [{"t": "listen_pick", "n": 7}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u16.p1", "icon": "sunrise", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 7}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u16.p2", "icon": "sunrise", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 7}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u16.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 10}]}
+      ]
+    },
+    {
+      "id": "l3",
+      "title": "Letters h r m d",
+      "icon": "house",
+      "fork": ["l3.r", "l3.m"],
+      "levels": [
+        {"id": "l3.h", "icon": "house", "new": ["letter.h", "noun.house"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l3.r", "icon": "rabbit_face", "new": ["letter.r", "noun.rabbit", "noun.rainbow", "noun.robot"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l3.m", "icon": "crescent_moon", "new": ["letter.m", "noun.mouse", "noun.moon"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l3.d", "icon": "drum", "new": ["letter.d", "noun.drum"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l3.p1", "icon": "house", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l3.p2", "icon": "house", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 2}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l3.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 10}]}
+      ]
+    },
+    {
+      "id": "u7",
+      "title": "Actions",
+      "icon": "man_running",
+      "fork": ["u7.l2", "u7.l3"],
+      "levels": [
+        {"id": "u3.l0", "icon": "waving_hand", "introCharacters": true, "new": [],
+         "exercises": [{"t": "character_pick", "n": 8}]},
+        {"id": "u7.l1", "icon": "man_running", "new": ["act.run", "act.walk", "act.swim"],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "action"}, {"t": "sentence_pick", "n": 2, "mode": "action"}]},
+        {"id": "u7.l2", "icon": "woman_dancing", "new": ["act.dance", "act.sleep", "act.climb"],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "action"}, {"t": "sentence_pick", "n": 2, "mode": "action"}]},
+        {"id": "u7.l3", "icon": "woman_swimming", "new": ["pron.she", "pron.he"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "pronoun"}]},
+        {"id": "u7.l4", "icon": "man_climbing", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "pronoun"}, {"t": "sentence_pick", "n": 3, "mode": "action"}]},
+        {"id": "u7.p1", "icon": "man_running", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 2, "mode": "action"}, {"t": "sentence_pick", "n": 1, "mode": "action"}, {"t": "scene_pick", "n": 3, "mode": "pronoun"}, {"t": "build_sentence", "n": 2, "mode": "action"}]},
+        {"id": "u7.p2", "icon": "man_running", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 2, "mode": "action"}, {"t": "sentence_pick", "n": 1, "mode": "action"}, {"t": "scene_pick", "n": 3, "mode": "pronoun"}, {"t": "build_sentence", "n": 2, "mode": "action"}]},
+        {"id": "u7.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 10}]}
+      ]
+    },
+    {
+      "id": "u9",
+      "title": "Feelings",
+      "icon": "grinning_face_with_big_eyes",
+      "levels": [
+        {"id": "u9.l1", "icon": "grinning_face_with_big_eyes", "new": ["feel.happy", "feel.sad", "feel.angry"],
+         "exercises": [{"t": "listen_pick", "n": 8}]},
+        {"id": "u9.l2", "icon": "fearful_face", "new": ["feel.scared", "feel.tired", "feel.surprised"],
+         "exercises": [{"t": "listen_pick", "n": 8}]},
+        {"id": "u9.l3", "icon": "smiling_face_with_smiling_eyes", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "feeling"}]},
+        {"id": "u9.l4", "icon": "crying_face", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "feeling"}, {"t": "sentence_pick", "n": 3, "mode": "feeling"}]},
+        {"id": "u9.p1", "icon": "grinning_face_with_big_eyes", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "scene_pick", "n": 3, "mode": "feeling"}, {"t": "sentence_pick", "n": 1, "mode": "feeling"}, {"t": "build_sentence", "n": 2, "mode": "feeling"}]},
+        {"id": "u9.p2", "icon": "grinning_face_with_big_eyes", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "scene_pick", "n": 3, "mode": "feeling"}, {"t": "sentence_pick", "n": 1, "mode": "feeling"}, {"t": "build_sentence", "n": 2, "mode": "feeling"}]},
+        {"id": "u9.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 10}]}
+      ]
+    },
+    {
+      "id": "u11",
+      "title": "Weather",
+      "icon": "sun_behind_cloud",
+      "levels": [
+        {"id": "u11.l1", "icon": "sun", "new": ["weather.sunny", "weather.cloudy", "weather.rainy"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "weather"}]},
+        {"id": "u11.l2", "icon": "cloud_with_snow", "new": ["weather.snowy", "weather.windy", "weather.stormy"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "weather"}]},
+        {"id": "u11.l3", "icon": "rainbow", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "weather"}, {"t": "sentence_pick", "n": 3, "mode": "weather"}]},
+        {"id": "u11.p1", "icon": "sun_behind_cloud", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 4, "mode": "weather"}, {"t": "sentence_pick", "n": 2, "mode": "weather"}, {"t": "build_sentence", "n": 2, "mode": "weather"}]},
+        {"id": "u11.p2", "icon": "sun_behind_cloud", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 4, "mode": "weather"}, {"t": "sentence_pick", "n": 2, "mode": "weather"}, {"t": "build_sentence", "n": 2, "mode": "weather"}]},
+        {"id": "u11.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 10}]}
+      ]
+    },
+    {
+      "id": "l4",
+      "title": "Letters g o u",
+      "icon": "goat",
+      "fork": ["l4.o", "l4.u"],
+      "levels": [
+        {"id": "l4.g", "icon": "goat", "new": ["letter.g", "noun.goat", "noun.guitar", "noun.gift"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l4.o", "icon": "octopus", "new": ["letter.o", "noun.octopus", "noun.ox"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l4.u", "icon": "umbrella", "new": ["letter.u", "noun.umbrella"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l4.p1", "icon": "goat", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l4.p2", "icon": "goat", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l4.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 11}]}
+      ]
+    },
+    {
+      "id": "u3",
+      "title": "Where is it?",
+      "icon": "package",
+      "levels": [
+        {"id": "u3.l1", "icon": "package", "new": ["noun.box", "noun.bed", "noun.chair"],
+         "exercises": [{"t": "listen_pick", "n": 8}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u3.l2", "icon": "chair", "new": ["prep.on"],
+         "exercises": [{"t": "scene_pick", "mode": "prep", "n": 9}]},
+        {"id": "u3.l3", "icon": "bed", "new": ["prep.under"],
+         "exercises": [{"t": "scene_pick", "mode": "prep", "n": 6}, {"t": "word_pick", "mode": "prep", "n": 3}]},
+        {"id": "u3.l5", "icon": "package", "new": ["prep.in"],
+         "exercises": [{"t": "scene_pick", "mode": "prep", "n": 6}, {"t": "word_pick", "mode": "prep", "n": 3}]},
+        {"id": "u3.l6", "icon": "deciduous_tree", "new": ["prep.next_to", "noun.tree"],
+         "exercises": [{"t": "scene_pick", "mode": "prep", "n": 6}, {"t": "word_pick", "mode": "prep", "n": 3}]},
+        {"id": "u3.l8", "icon": "soccer_ball", "new": ["noun.ball"],
+         "exercises": [{"t": "scene_pick", "mode": "animal", "n": 6}, {"t": "sentence_pick", "mode": "animal", "n": 3}]},
+        {"id": "u3.p1", "icon": "package", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 1}, {"t": "scene_pick", "n": 1, "mode": "prep"}, {"t": "word_pick", "n": 2, "mode": "prep"}, {"t": "scene_pick", "n": 2, "mode": "animal"}, {"t": "sentence_pick", "n": 1, "mode": "animal"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 1, "mode": "animal"}]},
+        {"id": "u3.p2", "icon": "package", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 1}, {"t": "scene_pick", "n": 1, "mode": "prep"}, {"t": "word_pick", "n": 2, "mode": "prep"}, {"t": "scene_pick", "n": 2, "mode": "animal"}, {"t": "sentence_pick", "n": 1, "mode": "animal"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 1, "mode": "animal"}]},
+        {"id": "u3.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 11}]}
+      ]
+    },
+    {
+      "id": "u4b",
+      "title": "Likes",
+      "icon": "thumbs_up",
+      "levels": [
+        {"id": "u4.l3", "icon": "thumbs_up", "new": ["op.like"],
+         "exercises": [{"t": "scene_pick", "n": 9, "mode": "opinion"}]},
+        {"id": "u4.l4", "icon": "thumbs_down", "new": ["op.dislike"],
+         "exercises": [{"t": "scene_pick", "n": 7, "mode": "opinion"}, {"t": "sentence_pick", "n": 2, "mode": "opinion"}]},
+        {"id": "u4b.p1", "icon": "thumbs_up", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "opinion"}, {"t": "sentence_pick", "n": 2, "mode": "opinion"}, {"t": "build_sentence", "n": 2, "mode": "opinion"}]},
+        {"id": "u4b.p2", "icon": "thumbs_up", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "opinion"}, {"t": "sentence_pick", "n": 2, "mode": "opinion"}, {"t": "build_sentence", "n": 2, "mode": "opinion"}]},
+        {"id": "u4b.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 11}]}
+      ]
+    },
+    {
+      "id": "l5",
+      "title": "Letters l f b",
+      "icon": "lion",
+      "fork": ["l5.f", "l5.b"],
+      "levels": [
+        {"id": "l5.l", "icon": "lion", "new": ["letter.l", "noun.lion", "noun.lemon", "noun.leaf"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l5.f", "icon": "fox", "new": ["letter.f", "noun.fox", "noun.frog"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l5.b", "icon": "bus", "new": ["letter.b", "noun.bus"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l5.p1", "icon": "lion", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l5.p2", "icon": "lion", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l5.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 11}]}
+      ]
+    },
+    {
+      "id": "u10",
+      "title": "Home",
+      "icon": "door",
+      "fork": ["u10.l2", "u10.l3"],
+      "levels": [
+        {"id": "u10.l1", "icon": "door", "new": ["noun.door", "noun.window", "noun.sofa"],
+         "exercises": [{"t": "listen_pick", "n": 9}]},
+        {"id": "u10.l2", "icon": "bathtub", "new": ["noun.bath", "noun.toilet", "noun.mirror"],
+         "exercises": [{"t": "listen_pick", "n": 8}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u10.l3", "icon": "cat", "new": ["gr.there_is"],
+         "exercises": [{"t": "scene_pick", "n": 9, "mode": "there"}]},
+        {"id": "u10.l4", "icon": "couch_and_lamp", "new": ["gr.there_are"],
+         "exercises": [{"t": "scene_pick", "n": 7, "mode": "there"}, {"t": "sentence_pick", "n": 2, "mode": "there"}]},
+        {"id": "u10.p1", "icon": "door", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "scene_pick", "n": 3, "mode": "there"}, {"t": "sentence_pick", "n": 1, "mode": "there"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 2, "mode": "there"}]},
+        {"id": "u10.p2", "icon": "door", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "scene_pick", "n": 3, "mode": "there"}, {"t": "sentence_pick", "n": 1, "mode": "there"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 2, "mode": "there"}]},
+        {"id": "u10.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 11}]}
+      ]
+    },
+    {
+      "id": "u12",
+      "title": "Have and has",
+      "icon": "teddy_bear",
+      "levels": [
+        {"id": "u12.l1", "icon": "teddy_bear", "new": ["noun.teddy", "noun.doll", "noun.puzzle"],
+         "exercises": [{"t": "listen_pick", "n": 10}]},
+        {"id": "u12.l2", "icon": "kite", "new": ["gr.has"],
+         "exercises": [{"t": "scene_pick", "n": 10, "mode": "has"}]},
+        {"id": "u12.l3", "icon": "puzzle_piece", "new": ["gr.have"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "has"}, {"t": "sentence_pick", "n": 2, "mode": "has"}]},
+        {"id": "u12.l4", "icon": "yo-yo", "new": ["noun.yoyo"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "scene_pick", "n": 5, "mode": "has"}, {"t": "match_pairs", "n": 1}]},
+        {"id": "u12.p1", "icon": "teddy_bear", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "scene_pick", "n": 3, "mode": "has"}, {"t": "sentence_pick", "n": 1, "mode": "has"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 2, "mode": "has"}]},
+        {"id": "u12.p2", "icon": "teddy_bear", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "scene_pick", "n": 3, "mode": "has"}, {"t": "sentence_pick", "n": 1, "mode": "has"}, {"t": "match_pairs", "n": 1}, {"t": "build_sentence", "n": 2, "mode": "has"}]},
+        {"id": "u12.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "u13",
+      "title": "Can and can't",
+      "icon": "check_mark_button",
+      "levels": [
+        {"id": "u13.l1", "icon": "water_wave", "new": ["ab.swim", "ab.fly", "ab.run", "mod.can"],
+         "exercises": [{"t": "scene_pick", "n": 10, "mode": "can"}]},
+        {"id": "u13.l2", "icon": "cross_mark", "new": ["mod.cant"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "can"}, {"t": "sentence_pick", "n": 2, "mode": "can"}]},
+        {"id": "u13.l3", "icon": "wing", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "can"}, {"t": "sentence_pick", "n": 4, "mode": "can"}]},
+        {"id": "u13.p1", "icon": "check_mark_button", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "can"}, {"t": "sentence_pick", "n": 3, "mode": "can"}, {"t": "build_sentence", "n": 2, "mode": "can"}]},
+        {"id": "u13.p2", "icon": "check_mark_button", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "can"}, {"t": "sentence_pick", "n": 3, "mode": "can"}, {"t": "build_sentence", "n": 2, "mode": "can"}]},
+        {"id": "u13.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "l6",
+      "title": "Letters j, ai, oa",
+      "icon": "snail",
+      "fork": ["l6.j", "l6.oa"],
+      "levels": [
+        {"id": "l6.ai", "icon": "snail", "new": ["letter.ai", "noun.rain", "noun.snail", "noun.train"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l6.j", "icon": "jellyfish", "new": ["letter.j", "noun.jellyfish", "noun.juice", "noun.jar"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l6.oa", "icon": "speedboat", "new": ["letter.oa", "noun.boat", "noun.coat", "noun.soap"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l6.p1", "icon": "snail", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l6.p2", "icon": "snail", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l6.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "u15",
+      "title": "Bigger and smaller",
+      "icon": "elephant",
+      "levels": [
+        {"id": "u15.l1", "icon": "elephant", "new": ["gr.bigger"],
+         "exercises": [{"t": "scene_pick", "n": 10, "mode": "compare"}]},
+        {"id": "u15.l2", "icon": "mouse_face", "new": ["gr.smaller"],
+         "exercises": [{"t": "scene_pick", "n": 8, "mode": "compare"}, {"t": "sentence_pick", "n": 2, "mode": "compare"}]},
+        {"id": "u15.l3", "icon": "horse", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 6, "mode": "compare"}, {"t": "sentence_pick", "n": 4, "mode": "compare"}]},
+        {"id": "u15.p1", "icon": "elephant", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "compare"}, {"t": "sentence_pick", "n": 3, "mode": "compare"}, {"t": "build_sentence", "n": 2, "mode": "compare"}]},
+        {"id": "u15.p2", "icon": "elephant", "new": [],
+         "exercises": [{"t": "scene_pick", "n": 5, "mode": "compare"}, {"t": "sentence_pick", "n": 3, "mode": "compare"}, {"t": "build_sentence", "n": 2, "mode": "compare"}]},
+        {"id": "u15.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "l7",
+      "title": "Letters v w y",
+      "icon": "violin",
+      "levels": [
+        {"id": "l7.v", "icon": "violin", "new": ["letter.v", "noun.violin", "noun.volcano"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}]},
+        {"id": "l7.w", "icon": "whale", "new": ["letter.w", "noun.whale", "noun.watermelon", "noun.worm"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l7.y", "icon": "yarn", "new": ["letter.y", "noun.yarn"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l7.p1", "icon": "violin", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l7.p2", "icon": "violin", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l7.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "l8",
+      "title": "Letters z x qu",
+      "icon": "zebra",
+      "levels": [
+        {"id": "l8.zx", "icon": "zebra", "new": ["letter.z", "noun.zebra", "letter.x", "noun.taxi"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 4}, {"t": "letter_word", "n": 3}]},
+        {"id": "l8.qu", "icon": "person_with_crown", "new": ["letter.qu", "noun.queen", "noun.squid"],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l8.p1", "icon": "zebra", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l8.p2", "icon": "zebra", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l8.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "u18",
+      "title": "Questions",
+      "icon": "red_question_mark",
+      "levels": [
+        {"id": "u18.l1", "icon": "red_question_mark", "new": ["q.who"],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.l2", "icon": "package", "new": ["q.what"],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.l3", "icon": "chair", "new": ["q.where"],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.l4", "icon": "waving_hand", "new": [],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.p1", "icon": "red_question_mark", "new": [],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.p2", "icon": "red_question_mark", "new": [],
+         "exercises": [{"t": "question_pick", "n": 10}]},
+        {"id": "u18.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "l9",
+      "title": "Letters sh ch th",
+      "icon": "ewe",
+      "levels": [
+        {"id": "l9.sh", "icon": "ewe", "new": ["letter.sh", "noun.sheep", "noun.ship", "noun.shell"],
+         "exercises": [{"t": "listen_pick", "n": 5}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}]},
+        {"id": "l9.ch", "icon": "chicken", "new": ["letter.ch", "noun.chicken", "noun.cherries"],
+         "exercises": [{"t": "listen_pick", "n": 4}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}]},
+        {"id": "l9.th", "icon": "tooth", "new": ["letter.th", "noun.tooth", "noun.thread"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l9.p1", "icon": "ewe", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l9.p2", "icon": "ewe", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l9.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    },
+    {
+      "id": "l10",
+      "title": "Letters ee oo",
+      "icon": "honeybee",
+      "levels": [
+        {"id": "l10.ee", "icon": "honeybee", "new": ["letter.ee", "noun.bee"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 4}, {"t": "letter_word", "n": 4}]},
+        {"id": "l10.oo", "icon": "spoon", "new": ["letter.oo", "noun.spoon"],
+         "exercises": [{"t": "listen_pick", "n": 2}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 2}, {"t": "match_pairs", "n": 1, "mode": "letters"}, {"t": "match_pairs", "n": 1, "mode": "case"}]},
+        {"id": "l10.p1", "icon": "honeybee", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l10.p2", "icon": "honeybee", "new": [],
+         "exercises": [{"t": "listen_pick", "n": 3}, {"t": "letter_sound", "n": 3}, {"t": "letter_word", "n": 3}, {"t": "match_pairs", "n": 1, "mode": "letters"}]},
+        {"id": "l10.check", "icon": "trophy", "checkpoint": true, "new": [],
+         "exercises": [{"t": "review", "n": 12}]}
+      ]
+    }
+  ]
+}
