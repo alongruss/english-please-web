@@ -194,7 +194,7 @@
          "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
         {"id": "u14.l2", "icon": "rocket", "new": ["opp.fast", "opp.slow"],
          "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
-        {"id": "u14.l3", "icon": "battery", "new": ["opp.full", "opp.empty", "opp.loud", "opp.quiet"],
+        {"id": "u14.l3", "icon": "glass_of_milk", "new": ["opp.full", "opp.empty", "opp.loud", "opp.quiet"],
          "exercises": [{"t": "listen_pick", "n": 6}, {"t": "match_pairs", "n": 1, "mode": "opposite"}]},
         {"id": "u14.l4", "icon": "night_with_stars", "new": [],
          "exercises": [{"t": "listen_pick", "n": 5}, {"t": "match_pairs", "n": 2, "mode": "opposite"}]},
