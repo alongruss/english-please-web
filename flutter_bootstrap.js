@@ -44,10 +44,36 @@ _flutter.buildConfig = {"engineRevision":"13e658725ddaa270601426d1485636157e38c3
 // writes with its own fonts: web/fonts/.)
 const config = { canvasKitBaseUrl: 'canvaskit/', fontFallbackBaseUrl: 'fonts/' };
 
+// Without WebGL (an old computer, or graphics acceleration turned off) Flutter draws without the
+// graphics card, but it still hands over every picture as something only the graphics card can
+// read, and none is seen. So there each picture is copied into the memory it draws from.
+function hasWebGL() {
+  const canvas = document.createElement('canvas');
+  return Boolean(canvas.getContext('webgl2') || canvas.getContext('webgl'));
+}
+
+function copyPictures(canvasKit) {
+  canvasKit.MakeLazyImageFromTextureSource = (picture) => {
+    const width = picture.displayWidth || picture.naturalWidth || picture.width;
+    const height = picture.displayHeight || picture.naturalHeight || picture.height;
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const context = canvas.getContext('2d', { willReadFrequently: true });
+    context.drawImage(picture, 0, 0);
+    return canvasKit.MakeImage(
+      { width, height, alphaType: canvasKit.AlphaType.Unpremul, colorType: canvasKit.ColorType.RGBA_8888, colorSpace: canvasKit.ColorSpace.SRGB },
+      context.getImageData(0, 0, width, height).data,
+      4 * width,
+    );
+  };
+}
+
 _flutter.loader.load({
   config,
   onEntrypointLoaded: async (engine) => {
     const app = await engine.initializeEngine(config);
+    if (!hasWebGL()) copyPictures(window.flutterCanvasKit);
     const start = document.getElementById('start');
     start.classList.add('ready');
     start.disabled = false;
