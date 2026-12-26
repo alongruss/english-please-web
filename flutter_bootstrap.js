@@ -79,10 +79,12 @@ _flutter.loader.load({
     start.disabled = false;
     start.addEventListener('click', async () => {
       try {
-        // Both have to begin inside the touch itself (Safari). Dart goes on with them:
-        // lib/platform/browser_sound.dart and browser_speaker.dart.
+        // All have to begin inside the touch itself (Safari). Dart goes on with them:
+        // lib/platform/browser_sound.dart, browser_recordings.dart and browser_speaker.dart.
         window.englishPleaseAudio = new AudioContext();
         window.englishPleaseAudio.resume();
+        window.englishPleaseVoice = new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=');
+        window.englishPleaseVoice.play().catch(() => {});
         const silence = new SpeechSynthesisUtterance(' ');
         silence.volume = 0;
         speechSynthesis.speak(silence);

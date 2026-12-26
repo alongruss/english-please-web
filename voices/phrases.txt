@@ -1,0 +1,3157 @@
+A
+A big ant
+A big bird
+A big cat
+A big cow
+A big dog
+A big duck
+A big fish
+A big horse
+A big insect
+A big panda
+A big pig
+A big snake
+A big tiger
+A black ant
+A black bird
+A black cat
+A black cow
+A black dog
+A black duck
+A black fish
+A black horse
+A black insect
+A black panda
+A black pig
+A black snake
+A black tiger
+A blue ant
+A blue bird
+A blue cat
+A blue cow
+A blue dog
+A blue duck
+A blue fish
+A blue horse
+A blue insect
+A blue panda
+A blue pig
+A blue snake
+A blue tiger
+A brown ant
+A brown bird
+A brown cat
+A brown cow
+A brown dog
+A brown duck
+A brown fish
+A brown horse
+A brown insect
+A brown panda
+A brown pig
+A brown snake
+A brown tiger
+A green ant
+A green bird
+A green cat
+A green cow
+A green dog
+A green duck
+A green fish
+A green horse
+A green insect
+A green panda
+A green pig
+A green snake
+A green tiger
+A pink ant
+A pink bird
+A pink cat
+A pink cow
+A pink dog
+A pink duck
+A pink fish
+A pink horse
+A pink insect
+A pink panda
+A pink pig
+A pink snake
+A pink tiger
+A purple ant
+A purple bird
+A purple cat
+A purple cow
+A purple dog
+A purple duck
+A purple fish
+A purple horse
+A purple insect
+A purple panda
+A purple pig
+A purple snake
+A purple tiger
+A red ant
+A red bird
+A red cat
+A red cow
+A red dog
+A red duck
+A red fish
+A red horse
+A red insect
+A red panda
+A red pig
+A red snake
+A red tiger
+A small ant
+A small bird
+A small cat
+A small cow
+A small dog
+A small duck
+A small fish
+A small horse
+A small insect
+A small panda
+A small pig
+A small snake
+A small tiger
+A yellow ant
+A yellow bird
+A yellow cat
+A yellow cow
+A yellow dog
+A yellow duck
+A yellow fish
+A yellow horse
+A yellow insect
+A yellow panda
+A yellow pig
+A yellow snake
+A yellow tiger
+An orange ant
+An orange bird
+An orange cat
+An orange cow
+An orange dog
+An orange duck
+An orange fish
+An orange horse
+An orange insect
+An orange panda
+An orange pig
+An orange snake
+An orange tiger
+B
+Ben
+Ben doesn't like apples
+Ben doesn't like bananas
+Ben doesn't like bread
+Ben doesn't like cake
+Ben doesn't like carrots
+Ben doesn't like cheese
+Ben doesn't like eggs
+Ben doesn't like milk
+Ben doesn't like pizza
+Ben doesn't like strawberries
+Ben doesn't like tomatoes
+Ben has a doll
+Ben has a puzzle
+Ben has a teddy bear
+Ben has a yo-yo
+Ben is angry
+Ben is climbing
+Ben is dancing
+Ben is happy
+Ben is in the bed
+Ben is in the box
+Ben is in the car
+Ben is next to the ball
+Ben is next to the bed
+Ben is next to the box
+Ben is next to the car
+Ben is next to the chair
+Ben is next to the cow
+Ben is next to the dog
+Ben is next to the elephant
+Ben is next to the horse
+Ben is next to the tree
+Ben is on the ball
+Ben is on the bed
+Ben is on the box
+Ben is on the car
+Ben is on the chair
+Ben is on the cow
+Ben is on the dog
+Ben is on the elephant
+Ben is on the horse
+Ben is on the tree
+Ben is running
+Ben is sad
+Ben is scared
+Ben is sleeping
+Ben is surprised
+Ben is swimming
+Ben is tired
+Ben is under the chair
+Ben is under the cow
+Ben is under the dog
+Ben is under the horse
+Ben is walking
+Ben likes apples
+Ben likes bananas
+Ben likes bread
+Ben likes cake
+Ben likes carrots
+Ben likes cheese
+Ben likes eggs
+Ben likes milk
+Ben likes pizza
+Ben likes strawberries
+Ben likes tomatoes
+C
+D
+E
+F
+Five birds
+Five cats
+Five cows
+Five dogs
+Five ducks
+Five fish
+Five horses
+Five pigs
+Four birds
+Four cats
+Four cows
+Four dogs
+Four ducks
+Four fish
+Four horses
+Four pigs
+G
+H
+He is climbing
+He is dancing
+He is running
+He is sleeping
+He is swimming
+He is walking
+I
+I have a doll
+I have a puzzle
+I have a teddy bear
+I have a yo-yo
+It
+It is cloudy
+It is rainy
+It is snowy
+It is stormy
+It is sunny
+It is windy
+J
+K
+L
+Lily
+Lily doesn't like apples
+Lily doesn't like bananas
+Lily doesn't like bread
+Lily doesn't like cake
+Lily doesn't like carrots
+Lily doesn't like cheese
+Lily doesn't like eggs
+Lily doesn't like milk
+Lily doesn't like pizza
+Lily doesn't like strawberries
+Lily doesn't like tomatoes
+Lily has a doll
+Lily has a puzzle
+Lily has a teddy bear
+Lily has a yo-yo
+Lily is angry
+Lily is climbing
+Lily is dancing
+Lily is happy
+Lily is in the bed
+Lily is in the box
+Lily is in the car
+Lily is next to the ball
+Lily is next to the bed
+Lily is next to the box
+Lily is next to the car
+Lily is next to the chair
+Lily is next to the cow
+Lily is next to the dog
+Lily is next to the elephant
+Lily is next to the horse
+Lily is next to the tree
+Lily is on the ball
+Lily is on the bed
+Lily is on the box
+Lily is on the car
+Lily is on the chair
+Lily is on the cow
+Lily is on the dog
+Lily is on the elephant
+Lily is on the horse
+Lily is on the tree
+Lily is running
+Lily is sad
+Lily is scared
+Lily is sleeping
+Lily is surprised
+Lily is swimming
+Lily is tired
+Lily is under the chair
+Lily is under the cow
+Lily is under the dog
+Lily is under the horse
+Lily is walking
+Lily likes apples
+Lily likes bananas
+Lily likes bread
+Lily likes cake
+Lily likes carrots
+Lily likes cheese
+Lily likes eggs
+Lily likes milk
+Lily likes pizza
+Lily likes strawberries
+Lily likes tomatoes
+M
+N
+O
+One bird
+One cat
+One cow
+One dog
+One duck
+One fish
+One horse
+One pig
+P
+R
+S
+She is climbing
+She is dancing
+She is running
+She is sleeping
+She is swimming
+She is walking
+T
+The
+The ant is bigger than the bird
+The ant is bigger than the cat
+The ant is bigger than the cow
+The ant is bigger than the dog
+The ant is bigger than the duck
+The ant is bigger than the elephant
+The ant is bigger than the fish
+The ant is bigger than the fox
+The ant is bigger than the frog
+The ant is bigger than the goat
+The ant is bigger than the horse
+The ant is bigger than the insect
+The ant is bigger than the jellyfish
+The ant is bigger than the kangaroo
+The ant is bigger than the lion
+The ant is bigger than the mouse
+The ant is bigger than the octopus
+The ant is bigger than the ox
+The ant is bigger than the panda
+The ant is bigger than the pig
+The ant is bigger than the rabbit
+The ant is bigger than the snail
+The ant is bigger than the snake
+The ant is bigger than the tiger
+The ant is in the bed
+The ant is in the box
+The ant is in the car
+The ant is next to the ball
+The ant is next to the bed
+The ant is next to the box
+The ant is next to the car
+The ant is next to the chair
+The ant is next to the cow
+The ant is next to the dog
+The ant is next to the elephant
+The ant is next to the horse
+The ant is next to the tree
+The ant is on the ball
+The ant is on the bed
+The ant is on the box
+The ant is on the car
+The ant is on the chair
+The ant is on the cow
+The ant is on the dog
+The ant is on the elephant
+The ant is on the horse
+The ant is on the tree
+The ant is smaller than the bird
+The ant is smaller than the cat
+The ant is smaller than the cow
+The ant is smaller than the dog
+The ant is smaller than the duck
+The ant is smaller than the elephant
+The ant is smaller than the fish
+The ant is smaller than the fox
+The ant is smaller than the frog
+The ant is smaller than the goat
+The ant is smaller than the horse
+The ant is smaller than the insect
+The ant is smaller than the jellyfish
+The ant is smaller than the kangaroo
+The ant is smaller than the lion
+The ant is smaller than the mouse
+The ant is smaller than the octopus
+The ant is smaller than the ox
+The ant is smaller than the panda
+The ant is smaller than the pig
+The ant is smaller than the rabbit
+The ant is smaller than the snail
+The ant is smaller than the snake
+The ant is smaller than the tiger
+The ant is under the chair
+The ant is under the cow
+The ant is under the dog
+The ant is under the horse
+The bird can fly
+The bird is bigger than the ant
+The bird is bigger than the cat
+The bird is bigger than the cow
+The bird is bigger than the dog
+The bird is bigger than the duck
+The bird is bigger than the elephant
+The bird is bigger than the fish
+The bird is bigger than the fox
+The bird is bigger than the frog
+The bird is bigger than the goat
+The bird is bigger than the horse
+The bird is bigger than the insect
+The bird is bigger than the jellyfish
+The bird is bigger than the kangaroo
+The bird is bigger than the lion
+The bird is bigger than the mouse
+The bird is bigger than the octopus
+The bird is bigger than the ox
+The bird is bigger than the panda
+The bird is bigger than the pig
+The bird is bigger than the rabbit
+The bird is bigger than the snail
+The bird is bigger than the snake
+The bird is bigger than the tiger
+The bird is in the bed
+The bird is in the box
+The bird is in the car
+The bird is next to the ball
+The bird is next to the bed
+The bird is next to the box
+The bird is next to the car
+The bird is next to the chair
+The bird is next to the cow
+The bird is next to the dog
+The bird is next to the elephant
+The bird is next to the horse
+The bird is next to the tree
+The bird is on the ball
+The bird is on the bed
+The bird is on the box
+The bird is on the car
+The bird is on the chair
+The bird is on the cow
+The bird is on the dog
+The bird is on the elephant
+The bird is on the horse
+The bird is on the tree
+The bird is smaller than the ant
+The bird is smaller than the cat
+The bird is smaller than the cow
+The bird is smaller than the dog
+The bird is smaller than the duck
+The bird is smaller than the elephant
+The bird is smaller than the fish
+The bird is smaller than the fox
+The bird is smaller than the frog
+The bird is smaller than the goat
+The bird is smaller than the horse
+The bird is smaller than the insect
+The bird is smaller than the jellyfish
+The bird is smaller than the kangaroo
+The bird is smaller than the lion
+The bird is smaller than the mouse
+The bird is smaller than the octopus
+The bird is smaller than the ox
+The bird is smaller than the panda
+The bird is smaller than the pig
+The bird is smaller than the rabbit
+The bird is smaller than the snail
+The bird is smaller than the snake
+The bird is smaller than the tiger
+The bird is under the chair
+The bird is under the cow
+The bird is under the dog
+The bird is under the horse
+The cat can run
+The cat can't fly
+The cat is bigger than the ant
+The cat is bigger than the bird
+The cat is bigger than the cow
+The cat is bigger than the dog
+The cat is bigger than the duck
+The cat is bigger than the elephant
+The cat is bigger than the fish
+The cat is bigger than the fox
+The cat is bigger than the frog
+The cat is bigger than the goat
+The cat is bigger than the horse
+The cat is bigger than the insect
+The cat is bigger than the jellyfish
+The cat is bigger than the kangaroo
+The cat is bigger than the lion
+The cat is bigger than the mouse
+The cat is bigger than the octopus
+The cat is bigger than the ox
+The cat is bigger than the panda
+The cat is bigger than the pig
+The cat is bigger than the rabbit
+The cat is bigger than the snail
+The cat is bigger than the snake
+The cat is bigger than the tiger
+The cat is in the bed
+The cat is in the box
+The cat is in the car
+The cat is next to the ball
+The cat is next to the bed
+The cat is next to the box
+The cat is next to the car
+The cat is next to the chair
+The cat is next to the cow
+The cat is next to the dog
+The cat is next to the elephant
+The cat is next to the horse
+The cat is next to the tree
+The cat is on the ball
+The cat is on the bed
+The cat is on the box
+The cat is on the car
+The cat is on the chair
+The cat is on the cow
+The cat is on the dog
+The cat is on the elephant
+The cat is on the horse
+The cat is on the tree
+The cat is smaller than the ant
+The cat is smaller than the bird
+The cat is smaller than the cow
+The cat is smaller than the dog
+The cat is smaller than the duck
+The cat is smaller than the elephant
+The cat is smaller than the fish
+The cat is smaller than the fox
+The cat is smaller than the frog
+The cat is smaller than the goat
+The cat is smaller than the horse
+The cat is smaller than the insect
+The cat is smaller than the jellyfish
+The cat is smaller than the kangaroo
+The cat is smaller than the lion
+The cat is smaller than the mouse
+The cat is smaller than the octopus
+The cat is smaller than the ox
+The cat is smaller than the panda
+The cat is smaller than the pig
+The cat is smaller than the rabbit
+The cat is smaller than the snail
+The cat is smaller than the snake
+The cat is smaller than the tiger
+The cat is under the chair
+The cat is under the cow
+The cat is under the dog
+The cat is under the horse
+The cow can't fly
+The cow can't swim
+The cow is bigger than the ant
+The cow is bigger than the bird
+The cow is bigger than the cat
+The cow is bigger than the dog
+The cow is bigger than the duck
+The cow is bigger than the elephant
+The cow is bigger than the fish
+The cow is bigger than the fox
+The cow is bigger than the frog
+The cow is bigger than the goat
+The cow is bigger than the horse
+The cow is bigger than the insect
+The cow is bigger than the jellyfish
+The cow is bigger than the kangaroo
+The cow is bigger than the lion
+The cow is bigger than the mouse
+The cow is bigger than the octopus
+The cow is bigger than the ox
+The cow is bigger than the panda
+The cow is bigger than the pig
+The cow is bigger than the rabbit
+The cow is bigger than the snail
+The cow is bigger than the snake
+The cow is bigger than the tiger
+The cow is in the bed
+The cow is in the box
+The cow is in the car
+The cow is next to the ball
+The cow is next to the bed
+The cow is next to the box
+The cow is next to the car
+The cow is next to the chair
+The cow is next to the dog
+The cow is next to the elephant
+The cow is next to the horse
+The cow is next to the tree
+The cow is on the ball
+The cow is on the bed
+The cow is on the box
+The cow is on the car
+The cow is on the chair
+The cow is on the dog
+The cow is on the elephant
+The cow is on the horse
+The cow is on the tree
+The cow is smaller than the ant
+The cow is smaller than the bird
+The cow is smaller than the cat
+The cow is smaller than the dog
+The cow is smaller than the duck
+The cow is smaller than the elephant
+The cow is smaller than the fish
+The cow is smaller than the fox
+The cow is smaller than the frog
+The cow is smaller than the goat
+The cow is smaller than the horse
+The cow is smaller than the insect
+The cow is smaller than the jellyfish
+The cow is smaller than the kangaroo
+The cow is smaller than the lion
+The cow is smaller than the mouse
+The cow is smaller than the octopus
+The cow is smaller than the ox
+The cow is smaller than the panda
+The cow is smaller than the pig
+The cow is smaller than the rabbit
+The cow is smaller than the snail
+The cow is smaller than the snake
+The cow is smaller than the tiger
+The cow is under the chair
+The cow is under the dog
+The cow is under the horse
+The dog can run
+The dog can swim
+The dog can't fly
+The dog is bigger than the ant
+The dog is bigger than the bird
+The dog is bigger than the cat
+The dog is bigger than the cow
+The dog is bigger than the duck
+The dog is bigger than the elephant
+The dog is bigger than the fish
+The dog is bigger than the fox
+The dog is bigger than the frog
+The dog is bigger than the goat
+The dog is bigger than the horse
+The dog is bigger than the insect
+The dog is bigger than the jellyfish
+The dog is bigger than the kangaroo
+The dog is bigger than the lion
+The dog is bigger than the mouse
+The dog is bigger than the octopus
+The dog is bigger than the ox
+The dog is bigger than the panda
+The dog is bigger than the pig
+The dog is bigger than the rabbit
+The dog is bigger than the snail
+The dog is bigger than the snake
+The dog is bigger than the tiger
+The dog is in the bed
+The dog is in the box
+The dog is in the car
+The dog is next to the ball
+The dog is next to the bed
+The dog is next to the box
+The dog is next to the car
+The dog is next to the chair
+The dog is next to the cow
+The dog is next to the elephant
+The dog is next to the horse
+The dog is next to the tree
+The dog is on the ball
+The dog is on the bed
+The dog is on the box
+The dog is on the car
+The dog is on the chair
+The dog is on the cow
+The dog is on the elephant
+The dog is on the horse
+The dog is on the tree
+The dog is smaller than the ant
+The dog is smaller than the bird
+The dog is smaller than the cat
+The dog is smaller than the cow
+The dog is smaller than the duck
+The dog is smaller than the elephant
+The dog is smaller than the fish
+The dog is smaller than the fox
+The dog is smaller than the frog
+The dog is smaller than the goat
+The dog is smaller than the horse
+The dog is smaller than the insect
+The dog is smaller than the jellyfish
+The dog is smaller than the kangaroo
+The dog is smaller than the lion
+The dog is smaller than the mouse
+The dog is smaller than the octopus
+The dog is smaller than the ox
+The dog is smaller than the panda
+The dog is smaller than the pig
+The dog is smaller than the rabbit
+The dog is smaller than the snail
+The dog is smaller than the snake
+The dog is smaller than the tiger
+The dog is under the chair
+The dog is under the cow
+The dog is under the horse
+The duck can fly
+The duck can swim
+The duck is bigger than the ant
+The duck is bigger than the bird
+The duck is bigger than the cat
+The duck is bigger than the cow
+The duck is bigger than the dog
+The duck is bigger than the elephant
+The duck is bigger than the fish
+The duck is bigger than the fox
+The duck is bigger than the frog
+The duck is bigger than the goat
+The duck is bigger than the horse
+The duck is bigger than the insect
+The duck is bigger than the jellyfish
+The duck is bigger than the kangaroo
+The duck is bigger than the lion
+The duck is bigger than the mouse
+The duck is bigger than the octopus
+The duck is bigger than the ox
+The duck is bigger than the panda
+The duck is bigger than the pig
+The duck is bigger than the rabbit
+The duck is bigger than the snail
+The duck is bigger than the snake
+The duck is bigger than the tiger
+The duck is in the bed
+The duck is in the box
+The duck is in the car
+The duck is next to the ball
+The duck is next to the bed
+The duck is next to the box
+The duck is next to the car
+The duck is next to the chair
+The duck is next to the cow
+The duck is next to the dog
+The duck is next to the elephant
+The duck is next to the horse
+The duck is next to the tree
+The duck is on the ball
+The duck is on the bed
+The duck is on the box
+The duck is on the car
+The duck is on the chair
+The duck is on the cow
+The duck is on the dog
+The duck is on the elephant
+The duck is on the horse
+The duck is on the tree
+The duck is smaller than the ant
+The duck is smaller than the bird
+The duck is smaller than the cat
+The duck is smaller than the cow
+The duck is smaller than the dog
+The duck is smaller than the elephant
+The duck is smaller than the fish
+The duck is smaller than the fox
+The duck is smaller than the frog
+The duck is smaller than the goat
+The duck is smaller than the horse
+The duck is smaller than the insect
+The duck is smaller than the jellyfish
+The duck is smaller than the kangaroo
+The duck is smaller than the lion
+The duck is smaller than the mouse
+The duck is smaller than the octopus
+The duck is smaller than the ox
+The duck is smaller than the panda
+The duck is smaller than the pig
+The duck is smaller than the rabbit
+The duck is smaller than the snail
+The duck is smaller than the snake
+The duck is smaller than the tiger
+The duck is under the chair
+The duck is under the cow
+The duck is under the dog
+The duck is under the horse
+The elephant is bigger than the ant
+The elephant is bigger than the bird
+The elephant is bigger than the cat
+The elephant is bigger than the cow
+The elephant is bigger than the dog
+The elephant is bigger than the duck
+The elephant is bigger than the fish
+The elephant is bigger than the fox
+The elephant is bigger than the frog
+The elephant is bigger than the goat
+The elephant is bigger than the horse
+The elephant is bigger than the insect
+The elephant is bigger than the jellyfish
+The elephant is bigger than the kangaroo
+The elephant is bigger than the lion
+The elephant is bigger than the mouse
+The elephant is bigger than the octopus
+The elephant is bigger than the ox
+The elephant is bigger than the panda
+The elephant is bigger than the pig
+The elephant is bigger than the rabbit
+The elephant is bigger than the snail
+The elephant is bigger than the snake
+The elephant is bigger than the tiger
+The elephant is in the bed
+The elephant is in the box
+The elephant is in the car
+The elephant is next to the ball
+The elephant is next to the bed
+The elephant is next to the box
+The elephant is next to the car
+The elephant is next to the chair
+The elephant is next to the cow
+The elephant is next to the dog
+The elephant is next to the horse
+The elephant is next to the tree
+The elephant is on the ball
+The elephant is on the bed
+The elephant is on the box
+The elephant is on the car
+The elephant is on the chair
+The elephant is on the cow
+The elephant is on the dog
+The elephant is on the horse
+The elephant is on the tree
+The elephant is smaller than the ant
+The elephant is smaller than the bird
+The elephant is smaller than the cat
+The elephant is smaller than the cow
+The elephant is smaller than the dog
+The elephant is smaller than the duck
+The elephant is smaller than the fish
+The elephant is smaller than the fox
+The elephant is smaller than the frog
+The elephant is smaller than the goat
+The elephant is smaller than the horse
+The elephant is smaller than the insect
+The elephant is smaller than the jellyfish
+The elephant is smaller than the kangaroo
+The elephant is smaller than the lion
+The elephant is smaller than the mouse
+The elephant is smaller than the octopus
+The elephant is smaller than the ox
+The elephant is smaller than the panda
+The elephant is smaller than the pig
+The elephant is smaller than the rabbit
+The elephant is smaller than the snail
+The elephant is smaller than the snake
+The elephant is smaller than the tiger
+The elephant is under the chair
+The elephant is under the cow
+The elephant is under the dog
+The elephant is under the horse
+The fish can swim
+The fish can't fly
+The fish can't run
+The fish is bigger than the ant
+The fish is bigger than the bird
+The fish is bigger than the cat
+The fish is bigger than the cow
+The fish is bigger than the dog
+The fish is bigger than the duck
+The fish is bigger than the elephant
+The fish is bigger than the fox
+The fish is bigger than the frog
+The fish is bigger than the goat
+The fish is bigger than the horse
+The fish is bigger than the insect
+The fish is bigger than the jellyfish
+The fish is bigger than the kangaroo
+The fish is bigger than the lion
+The fish is bigger than the mouse
+The fish is bigger than the octopus
+The fish is bigger than the ox
+The fish is bigger than the panda
+The fish is bigger than the pig
+The fish is bigger than the rabbit
+The fish is bigger than the snail
+The fish is bigger than the snake
+The fish is bigger than the tiger
+The fish is in the bed
+The fish is in the box
+The fish is in the car
+The fish is next to the ball
+The fish is next to the bed
+The fish is next to the box
+The fish is next to the car
+The fish is next to the chair
+The fish is next to the cow
+The fish is next to the dog
+The fish is next to the elephant
+The fish is next to the horse
+The fish is next to the tree
+The fish is on the ball
+The fish is on the bed
+The fish is on the box
+The fish is on the car
+The fish is on the chair
+The fish is on the cow
+The fish is on the dog
+The fish is on the elephant
+The fish is on the horse
+The fish is on the tree
+The fish is smaller than the ant
+The fish is smaller than the bird
+The fish is smaller than the cat
+The fish is smaller than the cow
+The fish is smaller than the dog
+The fish is smaller than the duck
+The fish is smaller than the elephant
+The fish is smaller than the fox
+The fish is smaller than the frog
+The fish is smaller than the goat
+The fish is smaller than the horse
+The fish is smaller than the insect
+The fish is smaller than the jellyfish
+The fish is smaller than the kangaroo
+The fish is smaller than the lion
+The fish is smaller than the mouse
+The fish is smaller than the octopus
+The fish is smaller than the ox
+The fish is smaller than the panda
+The fish is smaller than the pig
+The fish is smaller than the rabbit
+The fish is smaller than the snail
+The fish is smaller than the snake
+The fish is smaller than the tiger
+The fish is under the chair
+The fish is under the cow
+The fish is under the dog
+The fish is under the horse
+The fox is bigger than the ant
+The fox is bigger than the bird
+The fox is bigger than the cat
+The fox is bigger than the cow
+The fox is bigger than the dog
+The fox is bigger than the duck
+The fox is bigger than the elephant
+The fox is bigger than the fish
+The fox is bigger than the frog
+The fox is bigger than the goat
+The fox is bigger than the horse
+The fox is bigger than the insect
+The fox is bigger than the jellyfish
+The fox is bigger than the kangaroo
+The fox is bigger than the lion
+The fox is bigger than the mouse
+The fox is bigger than the octopus
+The fox is bigger than the ox
+The fox is bigger than the panda
+The fox is bigger than the pig
+The fox is bigger than the rabbit
+The fox is bigger than the snail
+The fox is bigger than the snake
+The fox is bigger than the tiger
+The fox is smaller than the ant
+The fox is smaller than the bird
+The fox is smaller than the cat
+The fox is smaller than the cow
+The fox is smaller than the dog
+The fox is smaller than the duck
+The fox is smaller than the elephant
+The fox is smaller than the fish
+The fox is smaller than the frog
+The fox is smaller than the goat
+The fox is smaller than the horse
+The fox is smaller than the insect
+The fox is smaller than the jellyfish
+The fox is smaller than the kangaroo
+The fox is smaller than the lion
+The fox is smaller than the mouse
+The fox is smaller than the octopus
+The fox is smaller than the ox
+The fox is smaller than the panda
+The fox is smaller than the pig
+The fox is smaller than the rabbit
+The fox is smaller than the snail
+The fox is smaller than the snake
+The fox is smaller than the tiger
+The frog is bigger than the ant
+The frog is bigger than the bird
+The frog is bigger than the cat
+The frog is bigger than the cow
+The frog is bigger than the dog
+The frog is bigger than the duck
+The frog is bigger than the elephant
+The frog is bigger than the fish
+The frog is bigger than the fox
+The frog is bigger than the goat
+The frog is bigger than the horse
+The frog is bigger than the insect
+The frog is bigger than the jellyfish
+The frog is bigger than the kangaroo
+The frog is bigger than the lion
+The frog is bigger than the mouse
+The frog is bigger than the octopus
+The frog is bigger than the ox
+The frog is bigger than the panda
+The frog is bigger than the pig
+The frog is bigger than the rabbit
+The frog is bigger than the snail
+The frog is bigger than the snake
+The frog is bigger than the tiger
+The frog is smaller than the ant
+The frog is smaller than the bird
+The frog is smaller than the cat
+The frog is smaller than the cow
+The frog is smaller than the dog
+The frog is smaller than the duck
+The frog is smaller than the elephant
+The frog is smaller than the fish
+The frog is smaller than the fox
+The frog is smaller than the goat
+The frog is smaller than the horse
+The frog is smaller than the insect
+The frog is smaller than the jellyfish
+The frog is smaller than the kangaroo
+The frog is smaller than the lion
+The frog is smaller than the mouse
+The frog is smaller than the octopus
+The frog is smaller than the ox
+The frog is smaller than the panda
+The frog is smaller than the pig
+The frog is smaller than the rabbit
+The frog is smaller than the snail
+The frog is smaller than the snake
+The frog is smaller than the tiger
+The goat is bigger than the ant
+The goat is bigger than the bird
+The goat is bigger than the cat
+The goat is bigger than the cow
+The goat is bigger than the dog
+The goat is bigger than the duck
+The goat is bigger than the elephant
+The goat is bigger than the fish
+The goat is bigger than the fox
+The goat is bigger than the frog
+The goat is bigger than the horse
+The goat is bigger than the insect
+The goat is bigger than the jellyfish
+The goat is bigger than the kangaroo
+The goat is bigger than the lion
+The goat is bigger than the mouse
+The goat is bigger than the octopus
+The goat is bigger than the ox
+The goat is bigger than the panda
+The goat is bigger than the pig
+The goat is bigger than the rabbit
+The goat is bigger than the snail
+The goat is bigger than the snake
+The goat is bigger than the tiger
+The goat is in the bed
+The goat is in the box
+The goat is in the car
+The goat is next to the ball
+The goat is next to the bed
+The goat is next to the box
+The goat is next to the car
+The goat is next to the chair
+The goat is next to the cow
+The goat is next to the dog
+The goat is next to the elephant
+The goat is next to the horse
+The goat is next to the tree
+The goat is on the ball
+The goat is on the bed
+The goat is on the box
+The goat is on the car
+The goat is on the chair
+The goat is on the cow
+The goat is on the dog
+The goat is on the elephant
+The goat is on the horse
+The goat is on the tree
+The goat is smaller than the ant
+The goat is smaller than the bird
+The goat is smaller than the cat
+The goat is smaller than the cow
+The goat is smaller than the dog
+The goat is smaller than the duck
+The goat is smaller than the elephant
+The goat is smaller than the fish
+The goat is smaller than the fox
+The goat is smaller than the frog
+The goat is smaller than the horse
+The goat is smaller than the insect
+The goat is smaller than the jellyfish
+The goat is smaller than the kangaroo
+The goat is smaller than the lion
+The goat is smaller than the mouse
+The goat is smaller than the octopus
+The goat is smaller than the ox
+The goat is smaller than the panda
+The goat is smaller than the pig
+The goat is smaller than the rabbit
+The goat is smaller than the snail
+The goat is smaller than the snake
+The goat is smaller than the tiger
+The goat is under the chair
+The goat is under the cow
+The goat is under the dog
+The goat is under the horse
+The horse can run
+The horse can't fly
+The horse can't swim
+The horse is bigger than the ant
+The horse is bigger than the bird
+The horse is bigger than the cat
+The horse is bigger than the cow
+The horse is bigger than the dog
+The horse is bigger than the duck
+The horse is bigger than the elephant
+The horse is bigger than the fish
+The horse is bigger than the fox
+The horse is bigger than the frog
+The horse is bigger than the goat
+The horse is bigger than the insect
+The horse is bigger than the jellyfish
+The horse is bigger than the kangaroo
+The horse is bigger than the lion
+The horse is bigger than the mouse
+The horse is bigger than the octopus
+The horse is bigger than the ox
+The horse is bigger than the panda
+The horse is bigger than the pig
+The horse is bigger than the rabbit
+The horse is bigger than the snail
+The horse is bigger than the snake
+The horse is bigger than the tiger
+The horse is in the bed
+The horse is in the box
+The horse is in the car
+The horse is next to the ball
+The horse is next to the bed
+The horse is next to the box
+The horse is next to the car
+The horse is next to the chair
+The horse is next to the cow
+The horse is next to the dog
+The horse is next to the elephant
+The horse is next to the tree
+The horse is on the ball
+The horse is on the bed
+The horse is on the box
+The horse is on the car
+The horse is on the chair
+The horse is on the cow
+The horse is on the dog
+The horse is on the elephant
+The horse is on the tree
+The horse is smaller than the ant
+The horse is smaller than the bird
+The horse is smaller than the cat
+The horse is smaller than the cow
+The horse is smaller than the dog
+The horse is smaller than the duck
+The horse is smaller than the elephant
+The horse is smaller than the fish
+The horse is smaller than the fox
+The horse is smaller than the frog
+The horse is smaller than the goat
+The horse is smaller than the insect
+The horse is smaller than the jellyfish
+The horse is smaller than the kangaroo
+The horse is smaller than the lion
+The horse is smaller than the mouse
+The horse is smaller than the octopus
+The horse is smaller than the ox
+The horse is smaller than the panda
+The horse is smaller than the pig
+The horse is smaller than the rabbit
+The horse is smaller than the snail
+The horse is smaller than the snake
+The horse is smaller than the tiger
+The horse is under the chair
+The horse is under the cow
+The horse is under the dog
+The insect is bigger than the ant
+The insect is bigger than the bird
+The insect is bigger than the cat
+The insect is bigger than the cow
+The insect is bigger than the dog
+The insect is bigger than the duck
+The insect is bigger than the elephant
+The insect is bigger than the fish
+The insect is bigger than the fox
+The insect is bigger than the frog
+The insect is bigger than the goat
+The insect is bigger than the horse
+The insect is bigger than the jellyfish
+The insect is bigger than the kangaroo
+The insect is bigger than the lion
+The insect is bigger than the mouse
+The insect is bigger than the octopus
+The insect is bigger than the ox
+The insect is bigger than the panda
+The insect is bigger than the pig
+The insect is bigger than the rabbit
+The insect is bigger than the snail
+The insect is bigger than the snake
+The insect is bigger than the tiger
+The insect is in the bed
+The insect is in the box
+The insect is in the car
+The insect is next to the ball
+The insect is next to the bed
+The insect is next to the box
+The insect is next to the car
+The insect is next to the chair
+The insect is next to the cow
+The insect is next to the dog
+The insect is next to the elephant
+The insect is next to the horse
+The insect is next to the tree
+The insect is on the ball
+The insect is on the bed
+The insect is on the box
+The insect is on the car
+The insect is on the chair
+The insect is on the cow
+The insect is on the dog
+The insect is on the elephant
+The insect is on the horse
+The insect is on the tree
+The insect is smaller than the ant
+The insect is smaller than the bird
+The insect is smaller than the cat
+The insect is smaller than the cow
+The insect is smaller than the dog
+The insect is smaller than the duck
+The insect is smaller than the elephant
+The insect is smaller than the fish
+The insect is smaller than the fox
+The insect is smaller than the frog
+The insect is smaller than the goat
+The insect is smaller than the horse
+The insect is smaller than the jellyfish
+The insect is smaller than the kangaroo
+The insect is smaller than the lion
+The insect is smaller than the mouse
+The insect is smaller than the octopus
+The insect is smaller than the ox
+The insect is smaller than the panda
+The insect is smaller than the pig
+The insect is smaller than the rabbit
+The insect is smaller than the snail
+The insect is smaller than the snake
+The insect is smaller than the tiger
+The insect is under the chair
+The insect is under the cow
+The insect is under the dog
+The insect is under the horse
+The jellyfish is bigger than the ant
+The jellyfish is bigger than the bird
+The jellyfish is bigger than the cat
+The jellyfish is bigger than the cow
+The jellyfish is bigger than the dog
+The jellyfish is bigger than the duck
+The jellyfish is bigger than the elephant
+The jellyfish is bigger than the fish
+The jellyfish is bigger than the fox
+The jellyfish is bigger than the frog
+The jellyfish is bigger than the goat
+The jellyfish is bigger than the horse
+The jellyfish is bigger than the insect
+The jellyfish is bigger than the kangaroo
+The jellyfish is bigger than the lion
+The jellyfish is bigger than the mouse
+The jellyfish is bigger than the octopus
+The jellyfish is bigger than the ox
+The jellyfish is bigger than the panda
+The jellyfish is bigger than the pig
+The jellyfish is bigger than the rabbit
+The jellyfish is bigger than the snail
+The jellyfish is bigger than the snake
+The jellyfish is bigger than the tiger
+The jellyfish is smaller than the ant
+The jellyfish is smaller than the bird
+The jellyfish is smaller than the cat
+The jellyfish is smaller than the cow
+The jellyfish is smaller than the dog
+The jellyfish is smaller than the duck
+The jellyfish is smaller than the elephant
+The jellyfish is smaller than the fish
+The jellyfish is smaller than the fox
+The jellyfish is smaller than the frog
+The jellyfish is smaller than the goat
+The jellyfish is smaller than the horse
+The jellyfish is smaller than the insect
+The jellyfish is smaller than the kangaroo
+The jellyfish is smaller than the lion
+The jellyfish is smaller than the mouse
+The jellyfish is smaller than the octopus
+The jellyfish is smaller than the ox
+The jellyfish is smaller than the panda
+The jellyfish is smaller than the pig
+The jellyfish is smaller than the rabbit
+The jellyfish is smaller than the snail
+The jellyfish is smaller than the snake
+The jellyfish is smaller than the tiger
+The kangaroo is bigger than the ant
+The kangaroo is bigger than the bird
+The kangaroo is bigger than the cat
+The kangaroo is bigger than the cow
+The kangaroo is bigger than the dog
+The kangaroo is bigger than the duck
+The kangaroo is bigger than the elephant
+The kangaroo is bigger than the fish
+The kangaroo is bigger than the fox
+The kangaroo is bigger than the frog
+The kangaroo is bigger than the goat
+The kangaroo is bigger than the horse
+The kangaroo is bigger than the insect
+The kangaroo is bigger than the jellyfish
+The kangaroo is bigger than the lion
+The kangaroo is bigger than the mouse
+The kangaroo is bigger than the octopus
+The kangaroo is bigger than the ox
+The kangaroo is bigger than the panda
+The kangaroo is bigger than the pig
+The kangaroo is bigger than the rabbit
+The kangaroo is bigger than the snail
+The kangaroo is bigger than the snake
+The kangaroo is bigger than the tiger
+The kangaroo is in the bed
+The kangaroo is in the box
+The kangaroo is in the car
+The kangaroo is next to the ball
+The kangaroo is next to the bed
+The kangaroo is next to the box
+The kangaroo is next to the car
+The kangaroo is next to the chair
+The kangaroo is next to the cow
+The kangaroo is next to the dog
+The kangaroo is next to the elephant
+The kangaroo is next to the horse
+The kangaroo is next to the tree
+The kangaroo is on the ball
+The kangaroo is on the bed
+The kangaroo is on the box
+The kangaroo is on the car
+The kangaroo is on the chair
+The kangaroo is on the cow
+The kangaroo is on the dog
+The kangaroo is on the elephant
+The kangaroo is on the horse
+The kangaroo is on the tree
+The kangaroo is smaller than the ant
+The kangaroo is smaller than the bird
+The kangaroo is smaller than the cat
+The kangaroo is smaller than the cow
+The kangaroo is smaller than the dog
+The kangaroo is smaller than the duck
+The kangaroo is smaller than the elephant
+The kangaroo is smaller than the fish
+The kangaroo is smaller than the fox
+The kangaroo is smaller than the frog
+The kangaroo is smaller than the goat
+The kangaroo is smaller than the horse
+The kangaroo is smaller than the insect
+The kangaroo is smaller than the jellyfish
+The kangaroo is smaller than the lion
+The kangaroo is smaller than the mouse
+The kangaroo is smaller than the octopus
+The kangaroo is smaller than the ox
+The kangaroo is smaller than the panda
+The kangaroo is smaller than the pig
+The kangaroo is smaller than the rabbit
+The kangaroo is smaller than the snail
+The kangaroo is smaller than the snake
+The kangaroo is smaller than the tiger
+The kangaroo is under the chair
+The kangaroo is under the cow
+The kangaroo is under the dog
+The kangaroo is under the horse
+The lion is bigger than the ant
+The lion is bigger than the bird
+The lion is bigger than the cat
+The lion is bigger than the cow
+The lion is bigger than the dog
+The lion is bigger than the duck
+The lion is bigger than the elephant
+The lion is bigger than the fish
+The lion is bigger than the fox
+The lion is bigger than the frog
+The lion is bigger than the goat
+The lion is bigger than the horse
+The lion is bigger than the insect
+The lion is bigger than the jellyfish
+The lion is bigger than the kangaroo
+The lion is bigger than the mouse
+The lion is bigger than the octopus
+The lion is bigger than the ox
+The lion is bigger than the panda
+The lion is bigger than the pig
+The lion is bigger than the rabbit
+The lion is bigger than the snail
+The lion is bigger than the snake
+The lion is bigger than the tiger
+The lion is smaller than the ant
+The lion is smaller than the bird
+The lion is smaller than the cat
+The lion is smaller than the cow
+The lion is smaller than the dog
+The lion is smaller than the duck
+The lion is smaller than the elephant
+The lion is smaller than the fish
+The lion is smaller than the fox
+The lion is smaller than the frog
+The lion is smaller than the goat
+The lion is smaller than the horse
+The lion is smaller than the insect
+The lion is smaller than the jellyfish
+The lion is smaller than the kangaroo
+The lion is smaller than the mouse
+The lion is smaller than the octopus
+The lion is smaller than the ox
+The lion is smaller than the panda
+The lion is smaller than the pig
+The lion is smaller than the rabbit
+The lion is smaller than the snail
+The lion is smaller than the snake
+The lion is smaller than the tiger
+The mouse is bigger than the ant
+The mouse is bigger than the bird
+The mouse is bigger than the cat
+The mouse is bigger than the cow
+The mouse is bigger than the dog
+The mouse is bigger than the duck
+The mouse is bigger than the elephant
+The mouse is bigger than the fish
+The mouse is bigger than the fox
+The mouse is bigger than the frog
+The mouse is bigger than the goat
+The mouse is bigger than the horse
+The mouse is bigger than the insect
+The mouse is bigger than the jellyfish
+The mouse is bigger than the kangaroo
+The mouse is bigger than the lion
+The mouse is bigger than the octopus
+The mouse is bigger than the ox
+The mouse is bigger than the panda
+The mouse is bigger than the pig
+The mouse is bigger than the rabbit
+The mouse is bigger than the snail
+The mouse is bigger than the snake
+The mouse is bigger than the tiger
+The mouse is in the bed
+The mouse is in the box
+The mouse is in the car
+The mouse is next to the ball
+The mouse is next to the bed
+The mouse is next to the box
+The mouse is next to the car
+The mouse is next to the chair
+The mouse is next to the cow
+The mouse is next to the dog
+The mouse is next to the elephant
+The mouse is next to the horse
+The mouse is next to the tree
+The mouse is on the ball
+The mouse is on the bed
+The mouse is on the box
+The mouse is on the car
+The mouse is on the chair
+The mouse is on the cow
+The mouse is on the dog
+The mouse is on the elephant
+The mouse is on the horse
+The mouse is on the tree
+The mouse is smaller than the ant
+The mouse is smaller than the bird
+The mouse is smaller than the cat
+The mouse is smaller than the cow
+The mouse is smaller than the dog
+The mouse is smaller than the duck
+The mouse is smaller than the elephant
+The mouse is smaller than the fish
+The mouse is smaller than the fox
+The mouse is smaller than the frog
+The mouse is smaller than the goat
+The mouse is smaller than the horse
+The mouse is smaller than the insect
+The mouse is smaller than the jellyfish
+The mouse is smaller than the kangaroo
+The mouse is smaller than the lion
+The mouse is smaller than the octopus
+The mouse is smaller than the ox
+The mouse is smaller than the panda
+The mouse is smaller than the pig
+The mouse is smaller than the rabbit
+The mouse is smaller than the snail
+The mouse is smaller than the snake
+The mouse is smaller than the tiger
+The mouse is under the chair
+The mouse is under the cow
+The mouse is under the dog
+The mouse is under the horse
+The octopus is bigger than the ant
+The octopus is bigger than the bird
+The octopus is bigger than the cat
+The octopus is bigger than the cow
+The octopus is bigger than the dog
+The octopus is bigger than the duck
+The octopus is bigger than the elephant
+The octopus is bigger than the fish
+The octopus is bigger than the fox
+The octopus is bigger than the frog
+The octopus is bigger than the goat
+The octopus is bigger than the horse
+The octopus is bigger than the insect
+The octopus is bigger than the jellyfish
+The octopus is bigger than the kangaroo
+The octopus is bigger than the lion
+The octopus is bigger than the mouse
+The octopus is bigger than the ox
+The octopus is bigger than the panda
+The octopus is bigger than the pig
+The octopus is bigger than the rabbit
+The octopus is bigger than the snail
+The octopus is bigger than the snake
+The octopus is bigger than the tiger
+The octopus is in the bed
+The octopus is in the box
+The octopus is in the car
+The octopus is next to the ball
+The octopus is next to the bed
+The octopus is next to the box
+The octopus is next to the car
+The octopus is next to the chair
+The octopus is next to the cow
+The octopus is next to the dog
+The octopus is next to the elephant
+The octopus is next to the horse
+The octopus is next to the tree
+The octopus is on the ball
+The octopus is on the bed
+The octopus is on the box
+The octopus is on the car
+The octopus is on the chair
+The octopus is on the cow
+The octopus is on the dog
+The octopus is on the elephant
+The octopus is on the horse
+The octopus is on the tree
+The octopus is smaller than the ant
+The octopus is smaller than the bird
+The octopus is smaller than the cat
+The octopus is smaller than the cow
+The octopus is smaller than the dog
+The octopus is smaller than the duck
+The octopus is smaller than the elephant
+The octopus is smaller than the fish
+The octopus is smaller than the fox
+The octopus is smaller than the frog
+The octopus is smaller than the goat
+The octopus is smaller than the horse
+The octopus is smaller than the insect
+The octopus is smaller than the jellyfish
+The octopus is smaller than the kangaroo
+The octopus is smaller than the lion
+The octopus is smaller than the mouse
+The octopus is smaller than the ox
+The octopus is smaller than the panda
+The octopus is smaller than the pig
+The octopus is smaller than the rabbit
+The octopus is smaller than the snail
+The octopus is smaller than the snake
+The octopus is smaller than the tiger
+The octopus is under the chair
+The octopus is under the cow
+The octopus is under the dog
+The octopus is under the horse
+The ox is bigger than the ant
+The ox is bigger than the bird
+The ox is bigger than the cat
+The ox is bigger than the cow
+The ox is bigger than the dog
+The ox is bigger than the duck
+The ox is bigger than the elephant
+The ox is bigger than the fish
+The ox is bigger than the fox
+The ox is bigger than the frog
+The ox is bigger than the goat
+The ox is bigger than the horse
+The ox is bigger than the insect
+The ox is bigger than the jellyfish
+The ox is bigger than the kangaroo
+The ox is bigger than the lion
+The ox is bigger than the mouse
+The ox is bigger than the octopus
+The ox is bigger than the panda
+The ox is bigger than the pig
+The ox is bigger than the rabbit
+The ox is bigger than the snail
+The ox is bigger than the snake
+The ox is bigger than the tiger
+The ox is in the bed
+The ox is in the box
+The ox is in the car
+The ox is next to the ball
+The ox is next to the bed
+The ox is next to the box
+The ox is next to the car
+The ox is next to the chair
+The ox is next to the cow
+The ox is next to the dog
+The ox is next to the elephant
+The ox is next to the horse
+The ox is next to the tree
+The ox is on the ball
+The ox is on the bed
+The ox is on the box
+The ox is on the car
+The ox is on the chair
+The ox is on the cow
+The ox is on the dog
+The ox is on the elephant
+The ox is on the horse
+The ox is on the tree
+The ox is smaller than the ant
+The ox is smaller than the bird
+The ox is smaller than the cat
+The ox is smaller than the cow
+The ox is smaller than the dog
+The ox is smaller than the duck
+The ox is smaller than the elephant
+The ox is smaller than the fish
+The ox is smaller than the fox
+The ox is smaller than the frog
+The ox is smaller than the goat
+The ox is smaller than the horse
+The ox is smaller than the insect
+The ox is smaller than the jellyfish
+The ox is smaller than the kangaroo
+The ox is smaller than the lion
+The ox is smaller than the mouse
+The ox is smaller than the octopus
+The ox is smaller than the panda
+The ox is smaller than the pig
+The ox is smaller than the rabbit
+The ox is smaller than the snail
+The ox is smaller than the snake
+The ox is smaller than the tiger
+The ox is under the chair
+The ox is under the cow
+The ox is under the dog
+The ox is under the horse
+The panda is bigger than the ant
+The panda is bigger than the bird
+The panda is bigger than the cat
+The panda is bigger than the cow
+The panda is bigger than the dog
+The panda is bigger than the duck
+The panda is bigger than the elephant
+The panda is bigger than the fish
+The panda is bigger than the fox
+The panda is bigger than the frog
+The panda is bigger than the goat
+The panda is bigger than the horse
+The panda is bigger than the insect
+The panda is bigger than the jellyfish
+The panda is bigger than the kangaroo
+The panda is bigger than the lion
+The panda is bigger than the mouse
+The panda is bigger than the octopus
+The panda is bigger than the ox
+The panda is bigger than the pig
+The panda is bigger than the rabbit
+The panda is bigger than the snail
+The panda is bigger than the snake
+The panda is bigger than the tiger
+The panda is in the bed
+The panda is in the box
+The panda is in the car
+The panda is next to the ball
+The panda is next to the bed
+The panda is next to the box
+The panda is next to the car
+The panda is next to the chair
+The panda is next to the cow
+The panda is next to the dog
+The panda is next to the elephant
+The panda is next to the horse
+The panda is next to the tree
+The panda is on the ball
+The panda is on the bed
+The panda is on the box
+The panda is on the car
+The panda is on the chair
+The panda is on the cow
+The panda is on the dog
+The panda is on the elephant
+The panda is on the horse
+The panda is on the tree
+The panda is smaller than the ant
+The panda is smaller than the bird
+The panda is smaller than the cat
+The panda is smaller than the cow
+The panda is smaller than the dog
+The panda is smaller than the duck
+The panda is smaller than the elephant
+The panda is smaller than the fish
+The panda is smaller than the fox
+The panda is smaller than the frog
+The panda is smaller than the goat
+The panda is smaller than the horse
+The panda is smaller than the insect
+The panda is smaller than the jellyfish
+The panda is smaller than the kangaroo
+The panda is smaller than the lion
+The panda is smaller than the mouse
+The panda is smaller than the octopus
+The panda is smaller than the ox
+The panda is smaller than the pig
+The panda is smaller than the rabbit
+The panda is smaller than the snail
+The panda is smaller than the snake
+The panda is smaller than the tiger
+The panda is under the chair
+The panda is under the cow
+The panda is under the dog
+The panda is under the horse
+The pig can't fly
+The pig is bigger than the ant
+The pig is bigger than the bird
+The pig is bigger than the cat
+The pig is bigger than the cow
+The pig is bigger than the dog
+The pig is bigger than the duck
+The pig is bigger than the elephant
+The pig is bigger than the fish
+The pig is bigger than the fox
+The pig is bigger than the frog
+The pig is bigger than the goat
+The pig is bigger than the horse
+The pig is bigger than the insect
+The pig is bigger than the jellyfish
+The pig is bigger than the kangaroo
+The pig is bigger than the lion
+The pig is bigger than the mouse
+The pig is bigger than the octopus
+The pig is bigger than the ox
+The pig is bigger than the panda
+The pig is bigger than the rabbit
+The pig is bigger than the snail
+The pig is bigger than the snake
+The pig is bigger than the tiger
+The pig is in the bed
+The pig is in the box
+The pig is in the car
+The pig is next to the ball
+The pig is next to the bed
+The pig is next to the box
+The pig is next to the car
+The pig is next to the chair
+The pig is next to the cow
+The pig is next to the dog
+The pig is next to the elephant
+The pig is next to the horse
+The pig is next to the tree
+The pig is on the ball
+The pig is on the bed
+The pig is on the box
+The pig is on the car
+The pig is on the chair
+The pig is on the cow
+The pig is on the dog
+The pig is on the elephant
+The pig is on the horse
+The pig is on the tree
+The pig is smaller than the ant
+The pig is smaller than the bird
+The pig is smaller than the cat
+The pig is smaller than the cow
+The pig is smaller than the dog
+The pig is smaller than the duck
+The pig is smaller than the elephant
+The pig is smaller than the fish
+The pig is smaller than the fox
+The pig is smaller than the frog
+The pig is smaller than the goat
+The pig is smaller than the horse
+The pig is smaller than the insect
+The pig is smaller than the jellyfish
+The pig is smaller than the kangaroo
+The pig is smaller than the lion
+The pig is smaller than the mouse
+The pig is smaller than the octopus
+The pig is smaller than the ox
+The pig is smaller than the panda
+The pig is smaller than the rabbit
+The pig is smaller than the snail
+The pig is smaller than the snake
+The pig is smaller than the tiger
+The pig is under the chair
+The pig is under the cow
+The pig is under the dog
+The pig is under the horse
+The rabbit is bigger than the ant
+The rabbit is bigger than the bird
+The rabbit is bigger than the cat
+The rabbit is bigger than the cow
+The rabbit is bigger than the dog
+The rabbit is bigger than the duck
+The rabbit is bigger than the elephant
+The rabbit is bigger than the fish
+The rabbit is bigger than the fox
+The rabbit is bigger than the frog
+The rabbit is bigger than the goat
+The rabbit is bigger than the horse
+The rabbit is bigger than the insect
+The rabbit is bigger than the jellyfish
+The rabbit is bigger than the kangaroo
+The rabbit is bigger than the lion
+The rabbit is bigger than the mouse
+The rabbit is bigger than the octopus
+The rabbit is bigger than the ox
+The rabbit is bigger than the panda
+The rabbit is bigger than the pig
+The rabbit is bigger than the snail
+The rabbit is bigger than the snake
+The rabbit is bigger than the tiger
+The rabbit is in the bed
+The rabbit is in the box
+The rabbit is in the car
+The rabbit is next to the ball
+The rabbit is next to the bed
+The rabbit is next to the box
+The rabbit is next to the car
+The rabbit is next to the chair
+The rabbit is next to the cow
+The rabbit is next to the dog
+The rabbit is next to the elephant
+The rabbit is next to the horse
+The rabbit is next to the tree
+The rabbit is on the ball
+The rabbit is on the bed
+The rabbit is on the box
+The rabbit is on the car
+The rabbit is on the chair
+The rabbit is on the cow
+The rabbit is on the dog
+The rabbit is on the elephant
+The rabbit is on the horse
+The rabbit is on the tree
+The rabbit is smaller than the ant
+The rabbit is smaller than the bird
+The rabbit is smaller than the cat
+The rabbit is smaller than the cow
+The rabbit is smaller than the dog
+The rabbit is smaller than the duck
+The rabbit is smaller than the elephant
+The rabbit is smaller than the fish
+The rabbit is smaller than the fox
+The rabbit is smaller than the frog
+The rabbit is smaller than the goat
+The rabbit is smaller than the horse
+The rabbit is smaller than the insect
+The rabbit is smaller than the jellyfish
+The rabbit is smaller than the kangaroo
+The rabbit is smaller than the lion
+The rabbit is smaller than the mouse
+The rabbit is smaller than the octopus
+The rabbit is smaller than the ox
+The rabbit is smaller than the panda
+The rabbit is smaller than the pig
+The rabbit is smaller than the snail
+The rabbit is smaller than the snake
+The rabbit is smaller than the tiger
+The rabbit is under the chair
+The rabbit is under the cow
+The rabbit is under the dog
+The rabbit is under the horse
+The snail is bigger than the ant
+The snail is bigger than the bird
+The snail is bigger than the cat
+The snail is bigger than the cow
+The snail is bigger than the dog
+The snail is bigger than the duck
+The snail is bigger than the elephant
+The snail is bigger than the fish
+The snail is bigger than the fox
+The snail is bigger than the frog
+The snail is bigger than the goat
+The snail is bigger than the horse
+The snail is bigger than the insect
+The snail is bigger than the jellyfish
+The snail is bigger than the kangaroo
+The snail is bigger than the lion
+The snail is bigger than the mouse
+The snail is bigger than the octopus
+The snail is bigger than the ox
+The snail is bigger than the panda
+The snail is bigger than the pig
+The snail is bigger than the rabbit
+The snail is bigger than the snake
+The snail is bigger than the tiger
+The snail is smaller than the ant
+The snail is smaller than the bird
+The snail is smaller than the cat
+The snail is smaller than the cow
+The snail is smaller than the dog
+The snail is smaller than the duck
+The snail is smaller than the elephant
+The snail is smaller than the fish
+The snail is smaller than the fox
+The snail is smaller than the frog
+The snail is smaller than the goat
+The snail is smaller than the horse
+The snail is smaller than the insect
+The snail is smaller than the jellyfish
+The snail is smaller than the kangaroo
+The snail is smaller than the lion
+The snail is smaller than the mouse
+The snail is smaller than the octopus
+The snail is smaller than the ox
+The snail is smaller than the panda
+The snail is smaller than the pig
+The snail is smaller than the rabbit
+The snail is smaller than the snake
+The snail is smaller than the tiger
+The snake is bigger than the ant
+The snake is bigger than the bird
+The snake is bigger than the cat
+The snake is bigger than the cow
+The snake is bigger than the dog
+The snake is bigger than the duck
+The snake is bigger than the elephant
+The snake is bigger than the fish
+The snake is bigger than the fox
+The snake is bigger than the frog
+The snake is bigger than the goat
+The snake is bigger than the horse
+The snake is bigger than the insect
+The snake is bigger than the jellyfish
+The snake is bigger than the kangaroo
+The snake is bigger than the lion
+The snake is bigger than the mouse
+The snake is bigger than the octopus
+The snake is bigger than the ox
+The snake is bigger than the panda
+The snake is bigger than the pig
+The snake is bigger than the rabbit
+The snake is bigger than the snail
+The snake is bigger than the tiger
+The snake is in the bed
+The snake is in the box
+The snake is in the car
+The snake is next to the ball
+The snake is next to the bed
+The snake is next to the box
+The snake is next to the car
+The snake is next to the chair
+The snake is next to the cow
+The snake is next to the dog
+The snake is next to the elephant
+The snake is next to the horse
+The snake is next to the tree
+The snake is on the ball
+The snake is on the bed
+The snake is on the box
+The snake is on the car
+The snake is on the chair
+The snake is on the cow
+The snake is on the dog
+The snake is on the elephant
+The snake is on the horse
+The snake is on the tree
+The snake is smaller than the ant
+The snake is smaller than the bird
+The snake is smaller than the cat
+The snake is smaller than the cow
+The snake is smaller than the dog
+The snake is smaller than the duck
+The snake is smaller than the elephant
+The snake is smaller than the fish
+The snake is smaller than the fox
+The snake is smaller than the frog
+The snake is smaller than the goat
+The snake is smaller than the horse
+The snake is smaller than the insect
+The snake is smaller than the jellyfish
+The snake is smaller than the kangaroo
+The snake is smaller than the lion
+The snake is smaller than the mouse
+The snake is smaller than the octopus
+The snake is smaller than the ox
+The snake is smaller than the panda
+The snake is smaller than the pig
+The snake is smaller than the rabbit
+The snake is smaller than the snail
+The snake is smaller than the tiger
+The snake is under the chair
+The snake is under the cow
+The snake is under the dog
+The snake is under the horse
+The tiger is bigger than the ant
+The tiger is bigger than the bird
+The tiger is bigger than the cat
+The tiger is bigger than the cow
+The tiger is bigger than the dog
+The tiger is bigger than the duck
+The tiger is bigger than the elephant
+The tiger is bigger than the fish
+The tiger is bigger than the fox
+The tiger is bigger than the frog
+The tiger is bigger than the goat
+The tiger is bigger than the horse
+The tiger is bigger than the insect
+The tiger is bigger than the jellyfish
+The tiger is bigger than the kangaroo
+The tiger is bigger than the lion
+The tiger is bigger than the mouse
+The tiger is bigger than the octopus
+The tiger is bigger than the ox
+The tiger is bigger than the panda
+The tiger is bigger than the pig
+The tiger is bigger than the rabbit
+The tiger is bigger than the snail
+The tiger is bigger than the snake
+The tiger is in the bed
+The tiger is in the box
+The tiger is in the car
+The tiger is next to the ball
+The tiger is next to the bed
+The tiger is next to the box
+The tiger is next to the car
+The tiger is next to the chair
+The tiger is next to the cow
+The tiger is next to the dog
+The tiger is next to the elephant
+The tiger is next to the horse
+The tiger is next to the tree
+The tiger is on the ball
+The tiger is on the bed
+The tiger is on the box
+The tiger is on the car
+The tiger is on the chair
+The tiger is on the cow
+The tiger is on the dog
+The tiger is on the elephant
+The tiger is on the horse
+The tiger is on the tree
+The tiger is smaller than the ant
+The tiger is smaller than the bird
+The tiger is smaller than the cat
+The tiger is smaller than the cow
+The tiger is smaller than the dog
+The tiger is smaller than the duck
+The tiger is smaller than the elephant
+The tiger is smaller than the fish
+The tiger is smaller than the fox
+The tiger is smaller than the frog
+The tiger is smaller than the goat
+The tiger is smaller than the horse
+The tiger is smaller than the insect
+The tiger is smaller than the jellyfish
+The tiger is smaller than the kangaroo
+The tiger is smaller than the lion
+The tiger is smaller than the mouse
+The tiger is smaller than the octopus
+The tiger is smaller than the ox
+The tiger is smaller than the panda
+The tiger is smaller than the pig
+The tiger is smaller than the rabbit
+The tiger is smaller than the snail
+The tiger is smaller than the snake
+The tiger is under the chair
+The tiger is under the cow
+The tiger is under the dog
+The tiger is under the horse
+There
+There are five ants
+There are five apples
+There are five bananas
+There are five birds
+There are five carrots
+There are five cats
+There are five cows
+There are five dogs
+There are five ducks
+There are five eggs
+There are five elephants
+There are five fish
+There are five foxes
+There are five frogs
+There are five goats
+There are five horses
+There are five insects
+There are five kangaroos
+There are five lemons
+There are five lions
+There are five mice
+There are five octopuses
+There are five oxen
+There are five pandas
+There are five pigs
+There are five rabbits
+There are five snakes
+There are five strawberries
+There are five tigers
+There are five tomatoes
+There are four ants
+There are four apples
+There are four bananas
+There are four birds
+There are four carrots
+There are four cats
+There are four cows
+There are four dogs
+There are four ducks
+There are four eggs
+There are four elephants
+There are four fish
+There are four foxes
+There are four frogs
+There are four goats
+There are four horses
+There are four insects
+There are four kangaroos
+There are four lemons
+There are four lions
+There are four mice
+There are four octopuses
+There are four oxen
+There are four pandas
+There are four pigs
+There are four rabbits
+There are four snakes
+There are four strawberries
+There are four tigers
+There are four tomatoes
+There are three ants
+There are three apples
+There are three bananas
+There are three birds
+There are three carrots
+There are three cats
+There are three cows
+There are three dogs
+There are three ducks
+There are three eggs
+There are three elephants
+There are three fish
+There are three foxes
+There are three frogs
+There are three goats
+There are three horses
+There are three insects
+There are three kangaroos
+There are three lemons
+There are three lions
+There are three mice
+There are three octopuses
+There are three oxen
+There are three pandas
+There are three pigs
+There are three rabbits
+There are three snakes
+There are three strawberries
+There are three tigers
+There are three tomatoes
+There are two ants
+There are two apples
+There are two bananas
+There are two birds
+There are two carrots
+There are two cats
+There are two cows
+There are two dogs
+There are two ducks
+There are two eggs
+There are two elephants
+There are two fish
+There are two foxes
+There are two frogs
+There are two goats
+There are two horses
+There are two insects
+There are two kangaroos
+There are two lemons
+There are two lions
+There are two mice
+There are two octopuses
+There are two oxen
+There are two pandas
+There are two pigs
+There are two rabbits
+There are two snakes
+There are two strawberries
+There are two tigers
+There are two tomatoes
+There is a banana
+There is a bird
+There is a carrot
+There is a cat
+There is a cow
+There is a dog
+There is a duck
+There is a fish
+There is a fox
+There is a frog
+There is a goat
+There is a horse
+There is a kangaroo
+There is a lemon
+There is a lion
+There is a mouse
+There is a panda
+There is a pig
+There is a rabbit
+There is a snake
+There is a strawberry
+There is a tiger
+There is a tomato
+There is an ant
+There is an apple
+There is an egg
+There is an elephant
+There is an insect
+There is an octopus
+There is an ox
+This is Ben
+This is Lily
+This is Tom
+This is Zoe
+Three birds
+Three cats
+Three cows
+Three dogs
+Three ducks
+Three fish
+Three horses
+Three pigs
+Tom
+Tom doesn't like apples
+Tom doesn't like bananas
+Tom doesn't like bread
+Tom doesn't like cake
+Tom doesn't like carrots
+Tom doesn't like cheese
+Tom doesn't like eggs
+Tom doesn't like milk
+Tom doesn't like pizza
+Tom doesn't like strawberries
+Tom doesn't like tomatoes
+Tom has a doll
+Tom has a puzzle
+Tom has a teddy bear
+Tom has a yo-yo
+Tom is angry
+Tom is climbing
+Tom is dancing
+Tom is happy
+Tom is in the bed
+Tom is in the box
+Tom is in the car
+Tom is next to the ball
+Tom is next to the bed
+Tom is next to the box
+Tom is next to the car
+Tom is next to the chair
+Tom is next to the cow
+Tom is next to the dog
+Tom is next to the elephant
+Tom is next to the horse
+Tom is next to the tree
+Tom is on the ball
+Tom is on the bed
+Tom is on the box
+Tom is on the car
+Tom is on the chair
+Tom is on the cow
+Tom is on the dog
+Tom is on the elephant
+Tom is on the horse
+Tom is on the tree
+Tom is running
+Tom is sad
+Tom is scared
+Tom is sleeping
+Tom is surprised
+Tom is swimming
+Tom is tired
+Tom is under the chair
+Tom is under the cow
+Tom is under the dog
+Tom is under the horse
+Tom is walking
+Tom likes apples
+Tom likes bananas
+Tom likes bread
+Tom likes cake
+Tom likes carrots
+Tom likes cheese
+Tom likes eggs
+Tom likes milk
+Tom likes pizza
+Tom likes strawberries
+Tom likes tomatoes
+Two birds
+Two cats
+Two cows
+Two dogs
+Two ducks
+Two fish
+Two horses
+Two pigs
+U
+V
+W
+What is in the bed?
+What is in the box?
+What is in the car?
+What is next to the ball?
+What is next to the bed?
+What is next to the box?
+What is next to the car?
+What is next to the chair?
+What is next to the cow?
+What is next to the dog?
+What is next to the elephant?
+What is next to the horse?
+What is next to the tree?
+What is on the ball?
+What is on the bed?
+What is on the box?
+What is on the car?
+What is on the chair?
+What is on the cow?
+What is on the dog?
+What is on the elephant?
+What is on the horse?
+What is on the tree?
+What is under the chair?
+What is under the cow?
+What is under the dog?
+What is under the horse?
+Where is Ben?
+Where is Lily?
+Where is Tom?
+Where is Zoe?
+Where is the ant?
+Where is the bird?
+Where is the cat?
+Where is the cow?
+Where is the dog?
+Where is the duck?
+Where is the elephant?
+Where is the fish?
+Where is the fox?
+Where is the frog?
+Where is the goat?
+Where is the horse?
+Where is the insect?
+Where is the jellyfish?
+Where is the kangaroo?
+Where is the lion?
+Where is the mouse?
+Where is the octopus?
+Where is the ox?
+Where is the panda?
+Where is the pig?
+Where is the rabbit?
+Where is the snail?
+Where is the snake?
+Where is the squid?
+Where is the tiger?
+Where is the whale?
+Where is the worm?
+Where is the zebra?
+Who is in the bed?
+Who is in the box?
+Who is in the car?
+Who is next to the ball?
+Who is next to the bed?
+Who is next to the box?
+Who is next to the car?
+Who is next to the chair?
+Who is next to the cow?
+Who is next to the dog?
+Who is next to the elephant?
+Who is next to the horse?
+Who is next to the tree?
+Who is on the ball?
+Who is on the bed?
+Who is on the box?
+Who is on the car?
+Who is on the chair?
+Who is on the cow?
+Who is on the dog?
+Who is on the elephant?
+Who is on the horse?
+Who is on the tree?
+Who is under the chair?
+Who is under the cow?
+Who is under the dog?
+Who is under the horse?
+X
+Y
+Z
+Zoe
+Zoe doesn't like apples
+Zoe doesn't like bananas
+Zoe doesn't like bread
+Zoe doesn't like cake
+Zoe doesn't like carrots
+Zoe doesn't like cheese
+Zoe doesn't like eggs
+Zoe doesn't like milk
+Zoe doesn't like pizza
+Zoe doesn't like strawberries
+Zoe doesn't like tomatoes
+Zoe has a doll
+Zoe has a puzzle
+Zoe has a teddy bear
+Zoe has a yo-yo
+Zoe is angry
+Zoe is climbing
+Zoe is dancing
+Zoe is happy
+Zoe is in the bed
+Zoe is in the box
+Zoe is in the car
+Zoe is next to the ball
+Zoe is next to the bed
+Zoe is next to the box
+Zoe is next to the car
+Zoe is next to the chair
+Zoe is next to the cow
+Zoe is next to the dog
+Zoe is next to the elephant
+Zoe is next to the horse
+Zoe is next to the tree
+Zoe is on the ball
+Zoe is on the bed
+Zoe is on the box
+Zoe is on the car
+Zoe is on the chair
+Zoe is on the cow
+Zoe is on the dog
+Zoe is on the elephant
+Zoe is on the horse
+Zoe is on the tree
+Zoe is running
+Zoe is sad
+Zoe is scared
+Zoe is sleeping
+Zoe is surprised
+Zoe is swimming
+Zoe is tired
+Zoe is under the chair
+Zoe is under the cow
+Zoe is under the dog
+Zoe is under the horse
+Zoe is walking
+Zoe likes apples
+Zoe likes bananas
+Zoe likes bread
+Zoe likes cake
+Zoe likes carrots
+Zoe likes cheese
+Zoe likes eggs
+Zoe likes milk
+Zoe likes pizza
+Zoe likes strawberries
+Zoe likes tomatoes
+a
+an
+angry
+ant
+ants
+apple
+apples
+are
+ay
+baff
+ball
+bam
+banana
+bananas
+bap
+bass
+bat
+bath
+bazz
+bear
+beck
+bed
+bee
+beff
+beg
+bell
+bem
+bep
+bess
+bet
+bezz
+bick
+big
+bigger
+bill
+bim
+bip
+bird
+birds
+bit
+bizz
+black
+blue
+boat
+bod
+boff
+bom
+bop
+bot
+box
+bozz
+bread
+brown
+brush teeth
+bud
+buff
+bug
+bull
+bup
+bus
+but
+buzz
+cab
+cad
+cag
+cake
+cam
+can
+can't
+cap
+car
+carrot
+carrots
+cat
+cats
+chair
+cheese
+cherries
+chicken
+chuh
+climbing
+cloudy
+coat
+cob
+cod
+cog
+cold
+cold, hot
+com
+cop
+cot
+cow
+cows
+cub
+cud
+cug
+cup
+cut
+dab
+dag
+dam
+dancing
+dap
+dat
+day
+day, night
+dazz
+deb
+deck
+deg
+dem
+dep
+det
+dib
+diff
+dig
+dim
+din
+dip
+diss
+dit
+dizz
+dob
+doesn't
+doesn't like
+doff
+dog
+dogs
+doll
+dom
+door
+dop
+dot
+dozz
+dress
+drum
+dub
+duck
+ducks
+duff
+dug
+dull
+dun
+dup
+dut
+duzz
+ear
+eat breakfast
+eee
+egg
+eggs
+elephant
+elephants
+empty
+empty, full
+eye
+fab
+fad
+fam
+fan
+fast
+fast, slow
+fat
+feb
+fed
+feg
+fem
+fen
+fep
+fet
+fib
+fid
+fig
+fim
+fin
+fip
+fish
+fit
+five
+fly
+fob
+fod
+fog
+fom
+fon
+foot
+fop
+fot
+four
+fox
+foxes
+frog
+frogs
+fub
+fud
+fug
+full
+full, empty
+fum
+fun
+fup
+fut
+gab
+gack
+gad
+gam
+gan
+gap
+gat
+geb
+ged
+geff
+gem
+gen
+gep
+gess
+get
+gezz
+gib
+gid
+gift
+gill
+gim
+gin
+gip
+giss
+git
+gizz
+go to bed
+go to school
+goat
+goats
+gob
+god
+gom
+gon
+gop
+goss
+got
+gozz
+green
+gub
+guck
+gud
+guitar
+gum
+gun
+gup
+guss
+gut
+guzz
+hand
+happy
+has
+hat
+have
+he
+horse
+horses
+hot
+hot, cold
+house
+in
+insect
+insects
+is
+jar
+jellyfish
+juice
+kangaroo
+kangaroos
+keb
+ked
+keg
+kem
+kep
+ket
+key
+kib
+kid
+kig
+kim
+kip
+kit
+kite
+kwuh
+lab
+lad
+lag
+lam
+lan
+lap
+lat
+leaf
+leb
+led
+leg
+lem
+lemon
+lemons
+len
+lep
+let
+lib
+lid
+lig
+like
+likes
+lim
+lin
+lion
+lions
+lip
+lit
+lob
+lod
+log
+lom
+lon
+lop
+lot
+loud
+loud, quiet
+lub
+lud
+lug
+lum
+lun
+lup
+lut
+mab
+mad
+maff
+mag
+mall
+man
+map
+mat
+mazz
+meb
+meck
+med
+meff
+meg
+mell
+men
+mep
+mess
+met
+mezz
+mib
+mice
+mid
+miff
+mig
+milk
+min
+mip
+mirror
+miss
+mit
+mizz
+mob
+mock
+mod
+moff
+mog
+moll
+mon
+moon
+mop
+moss
+mot
+mouse
+mouth
+mozz
+mub
+mud
+muff
+mug
+mun
+mup
+mut
+muzz
+nag
+nall
+nam
+nap
+nass
+nat
+nazz
+ned
+neg
+nell
+nem
+nep
+nest
+net
+next
+next to
+nid
+night
+night, day
+nill
+nim
+nip
+nit
+nizz
+nod
+noff
+nog
+noll
+nom
+nop
+nose
+noss
+not
+nozz
+nud
+nug
+null
+num
+nup
+nut
+nuzz
+octopus
+octopuses
+oh
+on
+one
+ooh
+orange
+ox
+oxen
+pab
+pad
+pag
+pam
+pan
+panda
+pandas
+peb
+peck
+ped
+peff
+peg
+pell
+pem
+pen
+pess
+pet
+pezz
+pib
+pick
+pid
+piff
+pig
+pigs
+pim
+pin
+pink
+pizza
+play
+pob
+pod
+poff
+pog
+pom
+pon
+pozz
+pub
+puff
+pug
+pull
+pum
+pun
+purple
+puss
+put
+puzz
+puzzle
+queen
+quiet
+quiet, loud
+rabbit
+rabbits
+rain
+rainbow
+rainy
+red
+robot
+run
+running
+sab
+sad
+sag
+sam
+san
+sap
+sat
+scared
+scarf
+seb
+sed
+seg
+sem
+sen
+sep
+set
+she
+sheep
+shell
+shh
+ship
+shirt
+shoe
+sib
+sid
+sig
+sim
+sin
+sip
+sit
+sleeping
+slow
+slow, fast
+small
+smaller
+snail
+snake
+snakes
+snowy
+soap
+sob
+socks
+sod
+sofa
+sog
+som
+son
+sop
+sot
+spoon
+squid
+stormy
+strawberries
+strawberry
+sub
+sud
+sug
+sum
+sun
+sunny
+sup
+surprised
+sut
+swim
+swimming
+tab
+tad
+tag
+tall
+tam
+tan
+tap
+taxi
+tazz
+teb
+teck
+ted
+teddy
+teddy bear
+teff
+tem
+ten
+tent
+tep
+tezz
+than
+the
+there are
+there is
+thread
+three
+thuh
+tib
+tid
+tig
+tiger
+tigers
+tim
+tin
+tip
+tired
+to
+tob
+tod
+toff
+toilet
+tom
+tomato
+tomatoes
+ton
+tooth
+top
+toss
+tozz
+train
+tree
+tub
+tud
+tuff
+tull
+tum
+tun
+tup
+tuss
+tuzz
+two
+umbrella
+under
+violin
+volcano
+wake up
+walking
+watermelon
+whale
+what
+where
+who
+window
+windy
+worm
+yarn
+yellow
+yo-yo
+zab
+zad
+zag
+zam
+zan
+zap
+zat
+zeb
+zebra
+zed
+zeg
+zem
+zen
+zep
+zet
+zib
+zid
+zig
+zim
+zin
+zip
+zit
+zob
+zod
+zog
+zom
+zon
+zop
+zot
+zub
+zud
+zug
+zum
+zun
+zup
+zut
+Hello!
