@@ -208,12 +208,12 @@
     {"id": "gr.bigger", "kind": "compare", "en": "bigger"},
     {"id": "gr.smaller", "kind": "compare", "en": "smaller"},
 
-    {"id": "day.wake_up", "kind": "noun", "en": "wake up", "emoji": "sunrise", "category": "routine", "mass": true, "picture": [{"flex": 2, "layers": [{"pose": "sleep"}, {"emoji": "alarm_clock", "at": [0.57, 0.19], "size": 0.3}]}, {"flex": 3, "layers": [{"pose": "stand"}]}]},
-    {"id": "day.breakfast", "kind": "noun", "en": "eat breakfast", "emoji": "bowl_with_spoon", "category": "routine", "mass": true, "picture": [[{"face": true}, {"emoji": "bowl_with_spoon", "at": [0.5, 0.74], "anchor": [0.5, 0.3], "size": 0.34}, {"emoji": "sunrise", "at": [0.85, 0.15], "size": 0.3}]]},
-    {"id": "day.brush_teeth", "kind": "noun", "en": "brush teeth", "emoji": "toothbrush", "category": "routine", "mass": true, "picture": [[{"face": true}, {"emoji": "toothbrush", "at": [0.5, 0.72], "anchor": [0.37, 0.22], "size": 0.4}]]},
-    {"id": "day.school", "kind": "noun", "en": "go to school", "emoji": "school", "category": "routine", "mass": true, "picture": [[{"pose": "walk", "at": [0.29, 0.52], "size": 0.62}, {"emoji": "school", "at": [0.73, 0.56], "size": 0.54}]]},
-    {"id": "day.play", "kind": "noun", "en": "play", "emoji": "playground_slide", "category": "routine", "mass": true, "picture": [[{"pose": "run"}, {"emoji": "soccer_ball", "at": [0.85, 0.85], "size": 0.3}]]},
-    {"id": "day.sleep", "kind": "noun", "en": "go to bed", "emoji": "bed", "category": "routine", "mass": true, "picture": [[{"pose": "walk", "at": [0.27, 0.52], "size": 0.6}, {"emoji": "bed", "at": [0.72, 0.62], "size": 0.56}, {"emoji": "crescent_moon", "at": [0.84, 0.24], "size": 0.22}]]},
+    {"id": "day.wake_up", "kind": "noun", "en": "wake up", "emoji": "sunrise", "category": "routine", "mass": true, "moving": "wake_up"},
+    {"id": "day.breakfast", "kind": "noun", "en": "eat breakfast", "emoji": "bowl_with_spoon", "category": "routine", "mass": true, "moving": "breakfast"},
+    {"id": "day.brush_teeth", "kind": "noun", "en": "brush teeth", "emoji": "toothbrush", "category": "routine", "mass": true, "moving": "brush_teeth"},
+    {"id": "day.school", "kind": "noun", "en": "go to school", "emoji": "school", "category": "routine", "mass": true, "moving": "school"},
+    {"id": "day.play", "kind": "noun", "en": "play", "emoji": "playground_slide", "category": "routine", "mass": true, "moving": "play"},
+    {"id": "day.sleep", "kind": "noun", "en": "go to bed", "emoji": "bed", "category": "routine", "mass": true, "moving": "bed"},
 
 
     {"id": "q.who", "kind": "question", "en": "who", "picture": [[{"emoji": "bust_in_silhouette", "show": [0, 0.5]}, {"emoji": "red_question_mark", "at": [0.5, 0.45], "size": 0.45, "show": [0, 0.5]}, {"face": true, "show": [0.5, 1]}]]},
@@ -232,11 +232,11 @@
     {"id": "pron.she", "kind": "pronoun", "en": "she"},
     {"id": "pron.he", "kind": "pronoun", "en": "he"},
 
-    {"id": "act.run", "kind": "action", "en": "running", "pose": "run", "past": "ran"},
-    {"id": "act.walk", "kind": "action", "en": "walking", "pose": "walk", "past": "walked"},
-    {"id": "act.swim", "kind": "action", "en": "swimming", "pose": "swim", "past": "swam"},
-    {"id": "act.dance", "kind": "action", "en": "dancing", "pose": "dance", "past": "danced"},
-    {"id": "act.sleep", "kind": "action", "en": "sleeping", "pose": "sleep", "past": "slept"},
-    {"id": "act.climb", "kind": "action", "en": "climbing", "pose": "climb", "past": "climbed"}
+    {"id": "act.run", "kind": "action", "en": "running", "pose": "run", "moving": "run", "past": "ran"},
+    {"id": "act.walk", "kind": "action", "en": "walking", "pose": "walk", "moving": "walk", "past": "walked"},
+    {"id": "act.swim", "kind": "action", "en": "swimming", "pose": "swim", "moving": "swim", "past": "swam"},
+    {"id": "act.dance", "kind": "action", "en": "dancing", "pose": "dance", "moving": "dance", "past": "danced"},
+    {"id": "act.sleep", "kind": "action", "en": "sleeping", "pose": "sleep", "moving": "sleep", "past": "slept"},
+    {"id": "act.climb", "kind": "action", "en": "climbing", "pose": "climb", "moving": "climb", "past": "climbed"}
   ]
 }
