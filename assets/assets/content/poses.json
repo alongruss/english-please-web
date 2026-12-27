@@ -6,13 +6,13 @@
     {"id": "run.girl", "emoji": "woman_running", "gender": "girl", "head": {"cx": 0.36, "cy": 0.175, "r": 0.13}, "facesLeft": true},
     {"id": "walk.boy", "emoji": "man_walking", "gender": "boy", "head": {"cx": 0.46, "cy": 0.15, "r": 0.15}, "facesLeft": true},
     {"id": "walk.girl", "emoji": "woman_walking", "gender": "girl", "head": {"cx": 0.47, "cy": 0.16, "r": 0.155}, "facesLeft": true},
-    {"id": "swim.boy", "emoji": "man_swimming", "gender": "boy", "head": {"cx": 0.45, "cy": 0.46, "r": 0.21, "angle": -40}, "facesLeft": true},
-    {"id": "swim.girl", "emoji": "woman_swimming", "gender": "girl", "head": {"cx": 0.43, "cy": 0.47, "r": 0.21, "angle": -40}, "facesLeft": true},
+    {"id": "swim.boy", "emoji": "man_swimming", "gender": "boy", "head": {"cx": 0.45, "cy": 0.46, "r": 0.21, "angle": -40}, "facesLeft": true, "covered": true},
+    {"id": "swim.girl", "emoji": "woman_swimming", "gender": "girl", "head": {"cx": 0.43, "cy": 0.47, "r": 0.21, "angle": -40}, "facesLeft": true, "covered": true},
     {"id": "dance.boy", "emoji": "man_dancing", "gender": "boy", "head": {"cx": 0.5, "cy": 0.19, "r": 0.14}},
     {"id": "dance.girl", "emoji": "woman_dancing", "gender": "girl", "head": {"cx": 0.41, "cy": 0.21, "r": 0.12}},
     {"id": "climb.boy", "emoji": "man_climbing", "gender": "boy", "head": {"cx": 0.79, "cy": 0.25, "r": 0.1}},
     {"id": "climb.girl", "emoji": "woman_climbing", "gender": "girl", "head": {"cx": 0.79, "cy": 0.26, "r": 0.1}},
-    {"id": "sleep.boy", "emoji": "person_in_bed", "gender": "boy", "head": {"cx": 0.28, "cy": 0.36, "r": 0.12}},
-    {"id": "sleep.girl", "emoji": "person_in_bed", "gender": "girl", "head": {"cx": 0.28, "cy": 0.36, "r": 0.12}}
+    {"id": "sleep.boy", "emoji": "person_in_bed", "gender": "boy", "head": {"cx": 0.28, "cy": 0.36, "r": 0.12}, "covered": true},
+    {"id": "sleep.girl", "emoji": "person_in_bed", "gender": "girl", "head": {"cx": 0.28, "cy": 0.36, "r": 0.12}, "covered": true}
   ]
 }
